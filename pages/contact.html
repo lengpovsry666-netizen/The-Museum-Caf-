@@ -1,0 +1,4091 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ទាក់ទង The Museum Café ដើម្បីកក់តុ ឬសំណួរ។">
+    <title>ទាក់ទងយើងខ្ញុំ | The Museum Café</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chatbot.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="../index.html">The Museum Café</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">ទំព័រដើម</a></li>
+                <li><a href="menu.html">ម៉ឺនុយ</a></li>
+                <li><a href="about.html">អំពីយើងខ្ញុំ</a></li>
+                <li><a href="contact.html" class="active">ទាក់ទងយើងខ្ញុំ</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn">ភាសា ▼</button>
+                    <div class="dropdown-content">
+                        <a href="#" onclick="switchLanguage('kh')" class="active-lang">ខ្មែរ</a>
+                        <a href="../en/contact.html">English</a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="background-image: url('../images/2.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 60px 20px;">
+        <div class="hero-content">
+            <h2>ទាក់ទងយើងខ្ញុំ</h2>
+            <p>យើងរីករាយក្នុងការស្វាគមន៍លោកអ្នក<br>
+            <em>ទាក់ទងយើងខ្ញុំសម្រាប់ការកក់តុនិងសាកសួរព័ត៌មានបន្ថែម</em></p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Contact Details Area -->
+        <section class="contact-details-area">
+            <div class="container">
+                <div class="details-header">
+                    <h2 class="details-title">ព័ត៌មានបន្ថែមរបស់យើងខ្ញុំ</h2>
+                    <p class="details-subtitle">ទាក់ទងយើងតាមរយៈប៉ាន់ណូណាមួយរបស់យើងខ្ញុំ</p>
+                </div>
+                
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <div class="card-icon location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">ទីតាំង</h3>
+                            <p class="card-info">Preah Ang Makhak Vann (ផ្លូវ ១៧៨)<br>ភ្នំពេញ ព្រះរាជាណាចក្រកម្ពុជា</p>
+                            <div class="card-badge">កណ្ដាលទីក្រុង</div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="card-icon phone">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">ទូរស័ព្ទ</h3>
+                            <p class="card-info"><a href="tel:+85586685665">+855 86 685 665</a></p>
+                            <div class="card-badge">បើកទទួល ២៤/៧</div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="card-icon email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">អ៊ីមែល</h3>
+                            <p class="card-info"><a href="mailto:themusecaffe@gmail.com">themusecaffe@gmail.com</a></p>
+                            <div class="card-badge">ឆ្លើយតបរហ័ស</div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="card-icon hours">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">ម៉ោងដំណើរការ</h3>
+                            <p class="card-info">រាល់ថ្ងៃ: ៩:០០ ព្រឹក - ១០:០០ យប់<br>បើករាល់ថ្ងៃ</p>
+                            <div class="card-badge">៧ ថ្ងៃក្នុងមួយសប្តាហ៍</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="garden-oasis-section">
+            <div class="falling-leaves">
+                <!-- Original leaves -->
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <div class="leaf-3d"></div>
+                <!-- New Maple Leaves -->
+                <div class="maple-leaf"></div>
+                <div class="maple-leaf"></div>
+                <!-- New Golden Leaves -->
+                <div class="golden-leaf"></div>
+                <!-- New Sakura Leaves -->
+                <div class="sakura-leaf"></div>
+                <div class="sakura-leaf"></div>
+                <div class="sakura-leaf"></div>
+            </div>
+            <div class="oasis-container">
+                <div class="oasis-header">
+                    <div class="museum-garden-accent">
+                        <div class="elegant-topiary topiary-central">
+                            <div class="topiary-trunk"></div>
+                            <div class="refined-sphere">
+                                <div class="pruned-leaf leaf-north"></div>
+                                <div class="pruned-leaf leaf-northeast"></div>
+                                <div class="pruned-leaf leaf-east"></div>
+                                <div class="pruned-leaf leaf-southeast"></div>
+                                <div class="pruned-leaf leaf-south"></div>
+                                <div class="pruned-leaf leaf-southwest"></div>
+                                <div class="pruned-leaf leaf-west"></div>
+                                <div class="pruned-leaf leaf-northwest"></div>
+                            </div>
+                        </div>
+                        <div class="ornate-podium podium-left">
+                            <div class="podium-platform"></div>
+                            <div class="classical-figure figure-standing">
+                                <div class="figure-head"></div>
+                                <div class="figure-torso"></div>
+                                <div class="figure-base"></div>
+                            </div>
+                        </div>
+                        <div class="ornate-podium podium-right">
+                            <div class="podium-platform"></div>
+                            <div class="classical-figure figure-seated">
+                                <div class="figure-head"></div>
+                                <div class="figure-upper-body"></div>
+                                <div class="figure-lower-body"></div>
+                                <div class="figure-seat"></div>
+                            </div>
+                        </div>
+                        <div class="formal-garden-arrangement">
+                            <div class="geometric-planter planter-north">
+                                <div class="planter-frame"></div>
+                                <div class="structured-plant north-plant">
+                                    <div class="main-stem"></div>
+                                    <div class="symmetric-leaf leaf-first"></div>
+                                    <div class="symmetric-leaf leaf-second"></div>
+                                    <div class="symmetric-leaf leaf-third"></div>
+                                </div>
+                            </div>
+                            <div class="geometric-planter planter-south">
+                                <div class="planter-frame"></div>
+                                <div class="structured-plant south-plant">
+                                    <div class="main-stem"></div>
+                                    <div class="symmetric-leaf leaf-first"></div>
+                                    <div class="symmetric-leaf leaf-second"></div>
+                                    <div class="symmetric-leaf leaf-third"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grand-arch arch-main">
+                            <div class="pillar-support pillar-left"></div>
+                            <div class="pillar-support pillar-right"></div>
+                            <div class="arch-beam">
+                                <div class="decorative-element element-one"></div>
+                                <div class="decorative-element element-two"></div>
+                                <div class="decorative-element element-three"></div>
+                                <div class="decorative-element element-four"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h2 class="oasis-title">កក់តុ ឬ សំណួរបន្ថែម</h2>
+                    <p class="oasis-subtitle">បង្កើតបទពិសោធន៍ទទួលទានអាហាររបស់លោកអ្នកនៅក្នុងសួនដ៏ប្រណិតរបស់យើង</p>
+                    
+                    <!-- ADDITIONAL: Decorative flowers near title area -->
+                    <div class="floating-rumduol title-flowers">
+                        <div class="rumduol rumduol-title-1">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-title-2">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-jasmine title-flowers">
+                        <div class="jasmine jasmine-title-1">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-title-2">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="oasis-form-wrapper">
+                    <div class="vine-decoration vine-left"></div>
+                    <div class="vine-decoration vine-right"></div>
+                    
+                    <!-- EXACT ORIGINAL: Floating Flowers Positioned on Input Boxes -->
+                    <div class="floating-rumduol">
+                        <div class="rumduol rumduol-name-flower">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-phone-flower">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-time-flower">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <!-- Additional Rumduol flowers at bottom corners -->
+                        <div class="rumduol rumduol-bottom-left-1">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-bottom-left-2">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-bottom-right-1">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                        <div class="rumduol rumduol-bottom-right-2">
+                            <div class="rumduol-center"></div>
+                            <div class="rumduol-petal petal-1"></div>
+                            <div class="rumduol-petal petal-2"></div>
+                            <div class="rumduol-petal petal-3"></div>
+                            <div class="rumduol-petal petal-4"></div>
+                            <div class="rumduol-petal petal-5"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-jasmine">
+                        <div class="jasmine jasmine-email-flower">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-date-flower">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-guests-flower">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <!-- Additional Jasmine flowers at bottom corners -->
+                        <div class="jasmine jasmine-bottom-left-1">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-bottom-left-2">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-bottom-right-1">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                        <div class="jasmine jasmine-bottom-right-2">
+                            <div class="jasmine-bud"></div>
+                            <div class="jasmine-petal j-petal-1"></div>
+                            <div class="jasmine-petal j-petal-2"></div>
+                            <div class="jasmine-petal j-petal-3"></div>
+                            <div class="jasmine-petal j-petal-4"></div>
+                            <div class="jasmine-petal j-petal-5"></div>
+                            <div class="jasmine-petal j-petal-6"></div>
+                            <div class="jasmine-petal j-petal-7"></div>
+                            <div class="jasmine-petal j-petal-8"></div>
+                        </div>
+                    </div>
+                    
+                    <form class="oasis-form" id="reservationForm">
+                        <div class="form-grid">
+                            <!-- Personal Info Section -->
+                            <div class="form-section personal-info">
+                                <div class="section-header">
+                                    <span class="section-icon">🌿</span>
+                                    <h3>ព័ត៌មានរបស់លោកអ្នក</h3>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="name" class="oasis-label">
+                                        <span class="label-deco"></span>
+                                        ឈ្មោះពេញ *
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="name" name="name" required class="oasis-input">
+                                        <div class="input-border"></div>
+                                        <div class="input-glow"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email" class="oasis-label">
+                                        <span class="label-deco"></span>
+                                        អ៊ីមែល *
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="email" name="email" required class="oasis-input">
+                                        <div class="input-border"></div>
+                                        <div class="input-glow"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone" class="oasis-label">
+                                        <span class="label-deco"></span>
+                                        លេខទូរស័ព្ទ *
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="tel" id="phone" name="phone" required class="oasis-input">
+                                        <div class="input-border"></div>
+                                        <div class="input-glow"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Booking Details Section -->
+                            <div class="form-section booking-details">
+                                <div class="section-header">
+                                    <span class="section-icon">🌺</span>
+                                    <h3>ព័ត៌មានកក់តុ</h3>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="date" class="oasis-label">
+                                            <span class="label-deco"></span>
+                                            កាលបរិច្ឆេទ *
+                                        </label>
+                                        <div class="input-wrapper">
+                                            <input type="date" id="date" name="date" required class="oasis-input">
+                                            <div class="input-border"></div>
+                                            <div class="input-glow"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="time" class="oasis-label">
+                                            <span class="label-deco"></span>
+                                            ម៉ោង *
+                                        </label>
+                                        <div class="input-wrapper">
+                                            <input type="time" id="time" name="time" required class="oasis-input">
+                                            <div class="input-border"></div>
+                                            <div class="input-glow"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="guests" class="oasis-label">
+                                        <span class="label-deco"></span>
+                                        ចំនួនភ្ញៀវ *
+                                    </label>
+                                    <div class="select-wrapper">
+                                        <select id="guests" name="guests" required class="oasis-select">
+                                            <option value="">ជ្រើសរើសចំនួនភ្ញៀវ</option>
+                                            <option value="1">១ ភ្ញៀវ</option>
+                                            <option value="2">២ ភ្ញៀវ</option>
+                                            <option value="3">៣ ភ្ញៀវ</option>
+                                            <option value="4">៤ ភ្ញៀវ</option>
+                                            <option value="5">៥ ភ្ញៀវ</option>
+                                            <option value="6">៦ ភ្ញៀវ</option>
+                                            <option value="7-10">៧-១០ ភ្ញៀវ</option>
+                                            <option value="10+">១០+ ភ្ញៀវ</option>
+                                        </select>
+                                        <div class="select-border"></div>
+                                        <div class="select-glow"></div>
+                                        <div class="select-arrow">⌄</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="message" class="oasis-label">
+                                <span class="label-deco"></span>
+                                សំណើពិសេស
+                            </label>
+                            <div class="textarea-wrapper">
+                                <textarea id="message" name="message" rows="4" placeholder="សំណើពិសេស ឬ កម្រិតអាហារ..." class="oasis-textarea"></textarea>
+                                <div class="textarea-border"></div>
+                                <div class="textarea-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="submit-wrapper">
+                            <button type="submit" class="oasis-submit-button">
+                                <span class="button-content">
+                                    <span class="button-icon">🌸</span>
+                                    <span class="button-text">ដាក់សំណើកក់តុ</span>
+                                </span>
+                                <div class="button-ripple"></div>
+                                <div class="button-petals">
+                                    <div class="petal petal-1"></div>
+                                    <div class="petal petal-2"></div>
+                                    <div class="petal petal-3"></div>
+                                </div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Clean slate for new flower implementation -->
+                
+                <div class="butterfly butterfly-1"></div>
+                <div class="butterfly butterfly-2"></div>
+            </div>
+        </section>
+
+        <!-- Find Us Map Section -->
+        <section class="map-section" id="map-section">
+            <div class="container">
+                <div class="find-us-container">
+                    <h2 class="find-us-title">ស្វែងយល់ពីទីតាំងយើងខ្ញុំ</h2>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=The+Museum+Café&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="directions-section">
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=The+Museum+Café" target="_blank" class="directions-button">
+                        <span>Find</span>
+                        <span>My Café</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>The Museum Café</h3>
+                        <p>ភោជនីយដ្ឋានដែលផ្តោតលើគុណភាព និងសេវាកម្មដ៏ល្អបំផុត។</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>ម៉ោងដំណើរការ</h4>
+                    <p>រាល់ថ្ងៃ: ៩:០០ ព្រឹក - ១០:០០ យប់<br>
+                    បើករាល់ថ្ងៃ<br>
+                    ៧ ថ្ងៃក្នុងមួយសប្តាហ៍</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ទាក់ទងយើងខ្ញុំ</h4>
+                    <p>ទូរស័ព្ទ: <a href="tel:+85586685665">+855 86 685 665</a><br>
+                    អ៊ីមែល: <a href="mailto:themusecaffe@gmail.com">themusecaffe@gmail.com</a><br>
+                    ទីតាំង: Preah Ang Makhak Vann (ផ្លូវ ១៧៨) ភ្នំពេញ ព្រះរាជាណាចក្រកម្ពុជា</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/themuseumcafepp/" class="social-link glass" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/explore/locations/272298416475467/the-museum-cafe/" class="social-link glass" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; ២០២៦ The Museum Café. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .contact-section {
+            padding: 60px 0;
+            background-color: #E6E6FA;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info h2,
+        .contact-form-wrapper h2 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: var(--primary-dark);
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            padding: 100px 0;
+            background: linear-gradient(145deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-form-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 15% 25%, rgba(76, 201, 240, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 85% 75%, rgba(67, 97, 238, 0.1) 0%, transparent 40%),
+                linear-gradient(45deg, transparent 48%, rgba(76, 201, 240, 0.03) 50%, transparent 52%);
+            background-size: 60px 60px, 80px 80px, 40px 40px;
+            animation: formGrid 30s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes formGrid {
+            0% { transform: translate(0, 0); opacity: 0.6; }
+            50% { opacity: 0.9; }
+            100% { transform: translate(40px, 40px); opacity: 0.6; }
+        }
+        
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(100, 100, 255, 0.1),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+            border: 2px solid #4cc9f0;
+            position: relative;
+            overflow: hidden;
+            z-index: 10;
+        }
+        
+        /* Form Elements */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #e0e0e0;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #4cc9f0;
+            border-radius: 10px;
+            background: rgba(30, 30, 46, 0.7);
+            color: #ffffff;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 20;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4cc9f0;
+            box-shadow: 
+                0 0 0 3px rgba(76, 201, 240, 0.3),
+                inset 0 2px 12px rgba(0, 0, 0, 0.4),
+                0 4px 15px rgba(76, 201, 240, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #94a3b8;
+            font-style: italic;
+        }
+        
+        .reservation-header-container {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .reservation-header-title {
+            display: inline-block;
+            font-size: 2.8rem;
+            color: #5d4037;
+            padding: 28px 55px;
+            background: linear-gradient(135deg, #d7ccc8 0%, #bcaaa4 50%, #a1887f 100%);
+            color: #5d4037;
+            border-radius: 18px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(93, 64, 55, 0.4), inset 0 3px 15px rgba(255, 255, 255, 0.3);
+            overflow: hidden;
+            font-weight: 800;
+            letter-spacing: 2px;
+            border: 4px solid #8d6e63;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            font-family: 'Georgia', serif;
+        }
+        
+        .reservation-header-title::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #efebe9 0%, #d7ccc8 50%, #bcaaa4 100%);
+            opacity: 0;
+            transition: opacity 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+            z-index: -1;
+            border-radius: 14px;
+        }
+        
+        .reservation-header-title:hover::before {
+            opacity: 1;
+        }
+        
+        .reservation-header-title::after {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            border: 3px double #8d6e63;
+            border-radius: 12px;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+        }
+        
+        .reservation-header-title:hover::after {
+            opacity: 0.8;
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(100, 100, 255, 0.1),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+            border: 2px solid #4cc9f0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #4cc9f0 0%, #4361ee 50%, #3a0ca3 100%);
+            box-shadow: 0 0 15px rgba(76, 201, 240, 0.5);
+        }
+        
+        .contact-form::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 3px;
+            height: 3px;
+            background: #f72585;
+            border-radius: 50%;
+            box-shadow: 
+                100px 50px 0 #4cc9f0,
+                200px 120px 0 #4361ee,
+                300px 80px 0 #f72585,
+                150px 200px 0 #4cc9f0,
+                250px 300px 0 #3a0ca3,
+                50px 250px 0 #4361ee;
+            animation: twinkle 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes twinkle {
+            0% { opacity: 0.3; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+            position: relative;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+            color: #4cc9f0;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-family: 'Orbitron', monospace;
+            text-shadow: 0 0 10px rgba(76, 201, 240, 0.5);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid #2d3748;
+            border-radius: 12px;
+            font-family: 'Lato', sans-serif;
+            font-size: 1.05rem;
+            transition: all 0.4s ease;
+            background: linear-gradient(to bottom, #1e293b 0%, #0f172a 100%);
+            color: #e2e8f0;
+            box-shadow: 
+                inset 0 2px 8px rgba(0, 0, 0, 0.3),
+                0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4cc9f0;
+            box-shadow: 
+                0 0 0 3px rgba(76, 201, 240, 0.3),
+                inset 0 2px 12px rgba(0, 0, 0, 0.4),
+                0 4px 15px rgba(76, 201, 240, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #94a3b8;
+            font-style: italic;
+        }
+        
+        .neon-reservation-button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 50%, #a5d6a7 100%);
+            color: #2e7d32;
+            border: 3px solid #4caf50;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3), inset 0 2px 10px rgba(255, 255, 255, 0.5);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 1px;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+        
+        .neon-reservation-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 50%, #c5e1a5 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: -1;
+            border-radius: 17px;
+        }
+        
+        .neon-reservation-button:hover::before {
+            opacity: 1;
+        }
+        
+        .neon-reservation-button::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 2px dashed #81c784;
+            border-radius: 15px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .neon-reservation-button:hover::after {
+            opacity: 0.7;
+        }
+        
+        .neon-reservation-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 
+                0 15px 35px rgba(76, 175, 80, 0.4),
+                inset 0 3px 15px rgba(255, 255, 255, 0.6),
+                0 0 25px rgba(76, 175, 80, 0.3);
+        }
+        
+        .neon-reservation-button:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+
+        .visit-us-container {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .visit-us-title {
+            display: inline-block;
+            font-size: 2.8rem;
+            color: #2e7d32;
+            padding: 25px 50px;
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 50%, #a5d6a7 100%);
+            color: #2e7d32;
+            border-radius: 20px;
+            position: relative;
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3), inset 0 2px 10px rgba(255, 255, 255, 0.5);
+            overflow: hidden;
+            font-weight: 800;
+            letter-spacing: 1px;
+            border: 3px solid #4caf50;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        .visit-us-title::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 50%, #c5e1a5 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: -1;
+            border-radius: 17px;
+        }
+
+        .visit-us-title:hover::before {
+            opacity: 1;
+        }
+
+        .visit-us-title::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 2px dashed #81c784;
+            border-radius: 15px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .visit-us-title:hover::after {
+            opacity: 0.7;
+        }
+
+        .info-group {
+            margin-bottom: 2rem;
+        }
+
+        .info-group h3 {
+            color: var(--primary-gold);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-group p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .info-group a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .info-group a:hover {
+            opacity: 0.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .contact-form-wrapper {
+            background: linear-gradient(145deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(100, 100, 255, 0.1),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.3);
+            border: 2px solid #4cc9f0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #4cc9f0 0%, #4361ee 50%, #3a0ca3 100%);
+            box-shadow: 0 0 15px rgba(76, 201, 240, 0.5);
+        }
+
+        .contact-form-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 3px;
+            height: 3px;
+            background: #f72585;
+            border-radius: 50%;
+            box-shadow: 
+                100px 50px 0 #4cc9f0,
+                200px 120px 0 #4361ee,
+                300px 80px 0 #f72585,
+                150px 200px 0 #4cc9f0,
+                250px 300px 0 #3a0ca3,
+                50px 250px 0 #4361ee;
+            animation: twinkle 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.3; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+            color: #4cc9f0;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-family: 'Orbitron', monospace;
+            text-shadow: 0 0 10px rgba(76, 201, 240, 0.5);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid #2d3748;
+            border-radius: 12px;
+            font-family: 'Lato', sans-serif;
+            font-size: 1.05rem;
+            transition: all 0.4s ease;
+            background: linear-gradient(to bottom, #1e293b 0%, #0f172a 100%);
+            color: #e2e8f0;
+            box-shadow: 
+                inset 0 2px 8px rgba(0, 0, 0, 0.3),
+                0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4cc9f0;
+            box-shadow: 
+                0 0 0 3px rgba(76, 201, 240, 0.3),
+                inset 0 2px 12px rgba(0, 0, 0, 0.4),
+                0 4px 15px rgba(76, 201, 240, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #94a3b8;
+            font-style: italic;
+        }
+
+        /* Map Section Styles */
+        .map-section {
+            padding: 80px 0;
+            background-image: url('../images/1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .find-us-container {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .find-us-title {
+            display: inline-block;
+            font-size: 2.8rem;
+            color: #2c3e50;
+            padding: 20px 45px;
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            border-radius: 12px;
+            position: relative;
+            box-shadow: 0 12px 25px rgba(52, 152, 219, 0.3);
+            overflow: hidden;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border: 2px solid #3498db;
+        }
+
+        .find-us-title::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: -1;
+        }
+
+        .find-us-title:hover::before {
+            opacity: 1;
+        }
+
+        .find-us-title::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .find-us-title:hover::after {
+            opacity: 1;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            margin-bottom: 0;
+            position: relative;
+            z-index: 2;
+            border: 2px solid #000000;
+            line-height: 0;
+        }
+
+        .enhanced-map {
+            position: relative;
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .map-container iframe {
+            position: relative;
+            z-index: 0;
+            border-radius: 20px;
+        }
+
+        .directions-section {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 3rem;
+            background-image: url('../images/4_.jpg');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: scroll;
+            border-radius: 25px;
+            position: relative;
+            overflow: hidden;
+            border: 4px solid #000000;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            isolation: isolate;
+        }
+
+        .directions-section::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30,10 Q40,5 50,15 T30,50 Q20,55 10,45 T30,10' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='1'/%3E%3C/svg%3E");
+            opacity: 0.4;
+            animation: flow 12s linear infinite;
+            border-radius: 20px;
+        }
+
+        @keyframes flow {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+
+        .directions-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 22px;
+            background: linear-gradient(135deg, #fdf8e6 0%, #fff5cc 100%);
+            color: #8B4513;
+            padding: 24px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            border: 2px solid #DAA520;
+            box-shadow: 
+                0 8px 25px rgba(218, 165, 32, 0.3),
+                0 4px 15px rgba(139, 69, 19, 0.2),
+                inset 0 2px 8px rgba(255, 245, 204, 0.6);
+            position: relative;
+            z-index: 2;
+            letter-spacing: 1px;
+            overflow: hidden;
+            cursor: pointer;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        .directions-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, 
+                rgba(255, 215, 0, 0.2) 0%, 
+                rgba(218, 165, 32, 0.1) 40%, 
+                transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: -1;
+        }
+
+        .directions-button::after {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            width: 80%;
+            height: 80%;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,15 Q65,25 75,40 Q85,55 75,70 Q65,85 50,80 Q35,85 25,70 Q15,55 25,40 Q35,25 50,15 Z' fill='none' stroke='%23DAA520' stroke-width='0.5'/%3E%3Ccircle cx='50' cy='45' r='8' fill='%23FFD700'/%3E%3C/svg%3E") center/contain no-repeat;
+            opacity: 0;
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            transform: scale(0.8) rotate(-10deg);
+        }
+
+        .directions-button:hover {
+            color: #5D4037;
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 
+                0 15px 40px rgba(218, 165, 32, 0.5),
+                0 8px 25px rgba(139, 69, 19, 0.3),
+                inset 0 3px 12px rgba(255, 245, 204, 0.8);
+            border-color: #B8860B;
+        }
+
+        .directions-button:hover::before {
+            opacity: 1;
+        }
+
+        .directions-button:hover::after {
+            opacity: 0.3;
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .directions-button:active {
+            transform: translateY(-4px) scale(1.02);
+        }
+
+        .directions-button span {
+            position: relative;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .directions-button span:first-child::before {
+            content: '🌸';
+            font-size: 1.5rem;
+            animation: flowerBloom 2s ease-in-out infinite alternate;
+            filter: drop-shadow(0 2px 4px rgba(139, 69, 19, 0.3));
+        }
+
+        .directions-button span:last-child::after {
+            content: '✨';
+            position: absolute;
+            right: -30px;
+            font-size: 1.4rem;
+            opacity: 0;
+            transform: translateY(10px) scale(0.7);
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            text-shadow: 0 0 8px rgba(255, 215, 0, 0.8);
+        }
+
+        .directions-button:hover span:last-child::after {
+            opacity: 1;
+            right: -38px;
+            transform: translateY(0) scale(1);
+        }
+
+        @keyframes flowerBloom {
+            0% { transform: scale(1) rotate(0deg); }
+            100% { transform: scale(1.2) rotate(5deg); }
+        }
+
+        @media (max-width: 768px) {
+            .map-section h2 {
+                font-size: 2rem;
+            }
+            
+            .directions-section {
+                padding: 1.5rem;
+                margin-top: 1.5rem;
+            }
+            
+            .directions-button {
+                padding: 14px 28px;
+                font-size: 1rem;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .directions-section {
+                padding: 1rem;
+            }
+            
+            .directions-button {
+                padding: 12px 24px;
+                font-size: 0.95rem;
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        .contact-form button {
+            margin-top: 1rem;
+            align-self: flex-start;
+        }
+
+        .neon-reservation-button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 50%, #a5d6a7 100%);
+            color: #2e7d32;
+            border: 3px solid #4caf50;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3), inset 0 2px 10px rgba(255, 255, 255, 0.5);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 1px;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+        .neon-reservation-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 50%, #c5e1a5 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: -1;
+            border-radius: 17px;
+        }
+
+        .neon-reservation-button:hover::before {
+            opacity: 1;
+        }
+
+        .neon-reservation-button::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 2px dashed #81c784;
+            border-radius: 15px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .neon-reservation-button:hover::after {
+            opacity: 0.7;
+        }
+
+        .neon-reservation-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 12px 30px rgba(76, 175, 80, 0.4), inset 0 3px 15px rgba(255, 255, 255, 0.7);
+            color: #1b5e20;
+        }
+
+        .form-note {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            font-style: italic;
+            margin-top: -1rem;
+        }
+
+        @media (max-width: 968px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-section {
+                padding: 40px 0;
+            }
+
+            .contact-form-wrapper {
+                padding: 1rem;
+            }
+            
+            .reservation-header-title {
+                font-size: 1.8rem;
+                padding: 20px 30px;
+            }
+            
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                font-size: 1rem;
+                padding: 12px;
+            }
+            
+            .neon-reservation-button {
+                font-size: 1.1rem;
+                padding: 15px 30px;
+            }
+        }
+
+        /* Professionally Redesigned Contact Details Area - Khmer Version */
+        .contact-details-area {
+            padding: 140px 0;
+            background: linear-gradient(135deg, #0c0c1d 0%, #1a1a2e 30%, #16213e 70%, #0f3460 100%);
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+        }
+        
+        .contact-details-area::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 15% 25%, rgba(102, 126, 234, 0.25) 0%, transparent 50%),
+                radial-gradient(ellipse at 85% 75%, rgba(118, 75, 162, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 40% 15%, rgba(255, 107, 107, 0.2) 0%, transparent 40%),
+                radial-gradient(circle at 70% 90%, rgba(76, 201, 240, 0.15) 0%, transparent 35%),
+                conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(102, 126, 234, 0.1) 90deg, transparent 180deg, rgba(255, 107, 107, 0.1) 270deg, transparent 360deg);
+            animation: detailsCosmicFlow 25s linear infinite;
+            z-index: 1;
+        }
+        
+        .contact-details-area::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(102,126,234,0.08)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>'),
+                linear-gradient(45deg, transparent 48%, rgba(255,255,255,0.03) 50%, transparent 52%),
+                linear-gradient(-45deg, transparent 48%, rgba(255,255,255,0.03) 50%, transparent 52%);
+            background-size: 60px 60px, 40px 40px, 40px 40px;
+            animation: detailsGridShift 30s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes detailsCosmicFlow {
+            0% { 
+                transform: rotate(0deg) scale(1);
+                opacity: 0.8;
+                background-position: 0% 0%;
+            }
+            25% { 
+                opacity: 1;
+                background-position: 25% 25%;
+            }
+            50% { 
+                transform: rotate(180deg) scale(1.1);
+                opacity: 0.9;
+                background-position: 50% 50%;
+            }
+            75% { 
+                opacity: 1;
+                background-position: 75% 75%;
+            }
+            100% { 
+                transform: rotate(360deg) scale(1);
+                opacity: 0.8;
+                background-position: 100% 100%;
+            }
+        }
+        
+        @keyframes detailsGridShift {
+            0% { 
+                transform: translate(0, 0) rotate(0deg);
+                opacity: 0.6;
+            }
+            25% { 
+                transform: translate(15px, 15px) rotate(90deg);
+                opacity: 0.8;
+            }
+            50% { 
+                transform: translate(30px, 0) rotate(180deg);
+                opacity: 0.7;
+            }
+            75% { 
+                transform: translate(15px, -15px) rotate(270deg);
+                opacity: 0.9;
+            }
+            100% { 
+                transform: translate(0, 0) rotate(360deg);
+                opacity: 0.6;
+            }
+        }
+        
+        .details-header {
+            text-align: center;
+            margin-bottom: 70px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .details-title {
+            font-size: 3.8rem;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 25px rgba(0, 0, 0, 0.4);
+            position: relative;
+            display: inline-block;
+        }
+        
+        /* Underline removed as requested */
+        
+        .details-subtitle {
+            font-size: 1.4rem;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .detail-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(25px);
+            border-radius: 22px;
+            padding: 32px 25px;
+            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 
+                0 12px 30px rgba(0, 0, 0, 0.2),
+                inset 0 0 15px rgba(102, 126, 234, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        
+        .detail-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            border-radius: 22px 22px 0 0;
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .detail-card.location::before {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+        
+        .detail-card.phone::before {
+            background: linear-gradient(90deg, #4cc9f0, #4895ef);
+        }
+        
+        .detail-card.email::before {
+            background: linear-gradient(90deg, #f72585, #b5179e);
+        }
+        
+        .detail-card.hours::before {
+            background: linear-gradient(90deg, #ff9e00, #ff5400);
+        }
+        
+        .detail-card:hover {
+            transform: translateY(-18px) scale(1.05);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.3),
+                inset 0 0 25px rgba(102, 126, 234, 0.15),
+                0 0 40px rgba(102, 126, 234, 0.25);
+        }
+        
+        .detail-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .card-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 22px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            animation: cardFloat 5s ease-in-out infinite;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-icon::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .detail-card:hover .card-icon::after {
+            opacity: 1;
+        }
+        
+        .card-icon.location {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+        
+        .card-icon.phone {
+            background: linear-gradient(135deg, #4cc9f0, #4895ef);
+        }
+        
+        .card-icon.email {
+            background: linear-gradient(135deg, #f72585, #b5179e);
+        }
+        
+        .card-icon.hours {
+            background: linear-gradient(135deg, #ff9e00, #ff5400);
+        }
+        
+        @keyframes cardFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-8px) rotate(2deg); }
+            50% { transform: translateY(-12px) rotate(0deg); }
+            75% { transform: translateY(-8px) rotate(-2deg); }
+        }
+        
+        .card-icon svg {
+            width: 30px;
+            height: 30px;
+            color: white;
+            stroke-width: 2;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .card-content {
+            flex: 1;
+            width: 100%;
+        }
+        
+        .card-title {
+            color: white;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            letter-spacing: 0.5px;
+        }
+        
+        .card-info {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.6;
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+        
+        .card-info a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 2px;
+        }
+        
+        .card-info a:hover {
+            color: white;
+            border-bottom: 1px solid white;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        
+        .card-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .detail-card:hover .card-badge {
+            background: rgba(255, 255, 255, 0.25);
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Contact Form Section */
+        .contact-form-section {
+            padding: 100px 0;
+            background: linear-gradient(145deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-form-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 15% 25%, rgba(76, 201, 240, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 85% 75%, rgba(67, 97, 238, 0.1) 0%, transparent 40%),
+                linear-gradient(45deg, transparent 48%, rgba(76, 201, 240, 0.03) 50%, transparent 52%);
+            background-size: 60px 60px, 80px 80px, 40px 40px;
+            animation: formGrid 30s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes formGrid {
+            0% { transform: translate(0, 0); opacity: 0.6; }
+            50% { opacity: 0.9; }
+            100% { transform: translate(40px, 40px); opacity: 0.6; }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .details-title {
+                font-size: 3rem;
+            }
+            
+            .details-subtitle {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Smartphone Responsive Design - Stack contact cards vertically */
+        /* Moved to end of file for higher specificity */
+        
+        /* New Pavilion Reservation Design - Khmer Version */
+        .reservation-pavilion-section {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #0c0c1d 0%, #1a1a2e 30%, #16213e 70%, #0f3460 100%);
+            position: relative;
+            overflow: hidden;
+            min-height: 100vh;
+        }
+        
+        .reservation-pavilion-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(102, 126, 234, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(76, 201, 240, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 40% 80%, rgba(247, 37, 133, 0.1) 0%, transparent 35%),
+                conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(67, 97, 238, 0.05) 120deg, transparent 240deg);
+            animation: pavilionPulse 25s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes pavilionPulse {
+            0% { transform: rotate(0deg) scale(1); opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { transform: rotate(360deg) scale(1.05); opacity: 0.7; }
+        }
+        
+        .pavilion-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .pavilion-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .pavilion-title-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        
+        .pavilion-title {
+            font-size: 3.5rem;
+            color: #fff;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 30px rgba(102, 126, 234, 0.5);
+            position: relative;
+            margin: 0;
+        }
+        
+        .title-accent {
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+            border-radius: 2px;
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
+            animation: accentGlow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes accentGlow {
+            0% { box-shadow: 0 0 20px rgba(102, 126, 234, 0.8); }
+            100% { box-shadow: 0 0 30px rgba(118, 75, 162, 0.8), 0 0 40px rgba(240, 147, 251, 0.6); }
+        }
+        
+        .pavilion-subtitle {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        
+        .pavilion-glass-box {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(25px);
+            border-radius: 30px;
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.3),
+                inset 0 0 30px rgba(102, 126, 234, 0.1),
+                0 0 60px rgba(102, 126, 234, 0.2);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+        
+        .glass-reflection {
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 48%, rgba(255, 255, 255, 0.03) 50%, transparent 52%);
+            transform: rotate(30deg);
+            animation: reflectionMove 8s linear infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes reflectionMove {
+            0% { transform: rotate(30deg) translateX(-100%); }
+            100% { transform: rotate(30deg) translateX(100%); }
+        }
+        
+        .glass-border-glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 30px;
+            box-shadow: 
+                inset 0 0 30px rgba(102, 126, 234, 0.3),
+                0 0 40px rgba(102, 126, 234, 0.4);
+            pointer-events: none;
+            animation: borderGlow 4s ease-in-out infinite alternate;
+        }
+        
+        @keyframes borderGlow {
+            0% { box-shadow: inset 0 0 30px rgba(102, 126, 234, 0.3), 0 0 40px rgba(102, 126, 234, 0.4); }
+            100% { box-shadow: inset 0 0 40px rgba(118, 75, 162, 0.4), 0 0 60px rgba(240, 147, 251, 0.5); }
+        }
+        
+        .pavilion-form {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .form-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .form-column {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        .glass-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .label-icon {
+            font-size: 1.2rem;
+            filter: drop-shadow(0 0 5px rgba(102, 126, 234, 0.5));
+        }
+        
+        .glass-input, .glass-select, .glass-textarea {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            color: #fff;
+            font-size: 1.1rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+        }
+        
+        .glass-input:focus, .glass-select:focus, .glass-textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 
+                0 0 0 4px rgba(102, 126, 234, 0.2),
+                0 10px 25px rgba(0, 0, 0, 0.3),
+                inset 0 2px 10px rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px) scale(1.02);
+        }
+        
+        .input-underline {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.4s ease;
+            border-radius: 2px;
+        }
+        
+        .glass-input:focus + .input-underline,
+        .glass-select:focus + .input-underline,
+        .glass-textarea:focus + .input-underline {
+            transform: scaleX(1);
+        }
+        
+        .select-arrow {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(255, 255, 255, 0.7);
+            pointer-events: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .glass-select:focus + .select-arrow {
+            transform: translateY(-50%) rotate(180deg);
+        }
+        
+        .full-width {
+            grid-column: 1 / -1;
+        }
+        
+        .submit-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .pavilion-submit-button {
+            position: relative;
+            padding: 18px 45px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 
+                0 10px 30px rgba(102, 126, 234, 0.4),
+                inset 0 2px 10px rgba(255, 255, 255, 0.2);
+        }
+        
+        .pavilion-submit-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 
+                0 15px 40px rgba(102, 126, 234, 0.6),
+                inset 0 2px 15px rgba(255, 255, 255, 0.3);
+        }
+        
+        .button-glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, transparent 50%, rgba(255,255,255,0.3) 100%);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+        
+        .pavilion-submit-button:hover .button-glow {
+            transform: translateX(100%);
+        }
+        
+        .button-shine {
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 20px;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: rotate(25deg);
+            transition: all 0.6s ease;
+            opacity: 0;
+        }
+        
+        .pavilion-submit-button:hover .button-shine {
+            left: 120%;
+            opacity: 1;
+        }
+        
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .floating-orb {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.6) 70%, transparent 100%);
+            box-shadow: 0 0 30px rgba(102, 126, 234, 0.6);
+            animation-duration: 15s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        
+        .orb-1 {
+            width: 20px;
+            height: 20px;
+            top: 20%;
+            left: 10%;
+            animation-name: floatOrb1;
+        }
+        
+        .orb-2 {
+            width: 15px;
+            height: 15px;
+            top: 60%;
+            right: 15%;
+            animation-name: floatOrb2;
+        }
+        
+        .orb-3 {
+            width: 25px;
+            height: 25px;
+            bottom: 30%;
+            left: 20%;
+            animation-name: floatOrb3;
+        }
+        
+        @keyframes floatOrb1 {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(50px, -30px) rotate(90deg); }
+            50% { transform: translate(30px, 40px) rotate(180deg); }
+            75% { transform: translate(-20px, 20px) rotate(270deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        @keyframes floatOrb2 {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(-40px, 50px) rotate(120deg); }
+            66% { transform: translate(60px, -20px) rotate(240deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        @keyframes floatOrb3 {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            20% { transform: translate(70px, 30px) rotate(72deg); }
+            40% { transform: translate(-30px, -60px) rotate(144deg); }
+            60% { transform: translate(40px, 20px) rotate(216deg); }
+            80% { transform: translate(-50px, 40px) rotate(288deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        .floating-particle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+            animation: floatParticle 8s infinite linear;
+        }
+        
+        .particle-1 {
+            top: 15%;
+            right: 25%;
+            animation-delay: 0s;
+        }
+        
+        .particle-2 {
+            top: 75%;
+            left: 25%;
+            animation-delay: 2s;
+        }
+        
+        .particle-3 {
+            bottom: 20%;
+            right: 30%;
+            animation-delay: 4s;
+        }
+        
+        @keyframes floatParticle {
+            0% { transform: translateY(0) translateX(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) translateX(50px); opacity: 0; }
+        }
+        
+        /* Responsive adjustments - Khmer Version */
+        @media (max-width: 992px) {
+            .form-layout {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .pavilion-title {
+                font-size: 2.8rem;
+            }
+        }
+        
+        /* Digital Garden Oasis Theme - Khmer Version */
+        .garden-oasis-section {
+            padding: 100px 0;
+            background: linear-gradient(145deg, #0a241a 0%, #1a3a2a 30%, #2a503a 70%, #3a664a 100%);
+            position: relative;
+            overflow: hidden;
+            min-height: 100vh;
+        }
+        
+        .garden-oasis-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 20% 30%, rgba(76, 175, 80, 0.2) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(139, 195, 74, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(205, 220, 57, 0.15) 0%, transparent 40%),
+                repeating-linear-gradient(45deg, transparent 0px, transparent 2px, rgba(76, 175, 80, 0.05) 2px, rgba(76, 175, 80, 0.05) 4px);
+            animation: gentleSwing 20s ease-in-out infinite alternate;
+            z-index: 1;
+        }
+        
+        @keyframes gentleSwing {
+            0% { transform: rotate(0deg) scale(1); opacity: 0.8; }
+            100% { transform: rotate(2deg) scale(1.02); opacity: 1; }
+        }
+        
+        .oasis-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .oasis-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .leaf-accent {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+        }
+        
+        .leaf {
+            width: 25px;
+            height: 35px;
+            background: linear-gradient(135deg, #4CAF50, #8BC34A);
+            border-radius: 50% 0 50% 50%;
+            transform: rotate(-45deg);
+            box-shadow: 0 2px 10px rgba(76, 175, 80, 0.4);
+            animation: leafFloat 6s ease-in-out infinite;
+        }
+        
+        .leaf-1 { animation-delay: 0s; }
+        .leaf-2 { animation-delay: 1s; transform: rotate(-45deg) scale(0.8); }
+        .leaf-3 { animation-delay: 2s; transform: rotate(-45deg) scale(1.2); }
+        
+        @keyframes leafFloat {
+            0%, 100% { transform: rotate(-45deg) translateY(0); }
+            50% { transform: rotate(-45deg) translateY(-10px); }
+        }
+        
+        .oasis-title {
+            font-size: 3.2rem;
+            color: #e8f5e8;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 
+                0 2px 20px rgba(76, 175, 80, 0.6),
+                0 0 30px rgba(76, 175, 80, 0.4),
+                0 0 40px rgba(76, 175, 80, 0.3);
+            margin: 30px 0 15px 0;
+            position: relative;
+        }
+        
+        .oasis-subtitle {
+            font-size: 1.2rem;
+            color: rgba(232, 245, 232, 0.9);
+            font-weight: 300;
+            max-width: 500px;
+            margin: 0 auto;
+            line-height: 1.6;
+            text-shadow: 
+                0 1px 15px rgba(76, 175, 80, 0.5),
+                0 0 20px rgba(76, 175, 80, 0.3),
+                0 0 30px rgba(76, 175, 80, 0.2);
+        }
+        
+        .oasis-form-wrapper {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 40px;
+            border: 1px solid rgba(76, 175, 80, 0.3);
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.25),
+                inset 0 0 20px rgba(76, 175, 80, 0.1),
+                0 0 40px rgba(76, 175, 80, 0.2);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 30px;
+            z-index: 100;
+        }
+        
+        .vine-decoration {
+            position: absolute;
+            width: 60px;
+            height: 150px;
+            background: linear-gradient(to bottom, #4CAF50, #8BC34A, transparent);
+            border-radius: 50% 50% 0 0;
+            opacity: 0.6;
+        }
+        
+        .vine-left {
+            top: -20px;
+            left: -30px;
+            transform: rotate(-20deg);
+        }
+        
+        .vine-right {
+            top: -20px;
+            right: -30px;
+            transform: rotate(20deg);
+        }
+        
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 30px;
+        }
+        
+        .form-section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid rgba(76, 175, 80, 0.2);
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .section-icon {
+            font-size: 1.5rem;
+            filter: drop-shadow(0 0 8px rgba(76, 175, 80, 0.6));
+        }
+        
+        .section-header h3 {
+            color: #c8e6c9;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 0;
+        }
+        
+        .oasis-label {
+            display: block;
+            margin-bottom: 10px;
+            color: rgba(232, 245, 232, 0.9);
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+        }
+        
+        .label-deco {
+            position: absolute;
+            left: -15px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 8px;
+            background: #4CAF50;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(76, 175, 80, 0.8);
+        }
+        
+        .input-wrapper, .select-wrapper, .textarea-wrapper {
+            position: relative;
+        }
+        
+        .oasis-input, .oasis-select, .oasis-textarea {
+            width: 100%;
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(76, 175, 80, 0.3);
+            border-radius: 12px;
+            color: #e8f5e8;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            position: relative;
+            pointer-events: auto;
+            z-index: 1000;
+        }
+        
+        .oasis-input:focus, .oasis-select:focus, .oasis-textarea:focus {
+            outline: none;
+            border-color: #4CAF50;
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 
+                0 0 0 3px rgba(76, 175, 80, 0.2),
+                0 5px 15px rgba(0, 0, 0, 0.2),
+                inset 0 1px 5px rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .input-border, .select-border, .textarea-border {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 12px;
+            border: 2px solid transparent;
+            background: linear-gradient(90deg, #4CAF50, #8BC34A, #CDDC39) border-box;
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .oasis-input:focus + .input-border,
+        .oasis-select:focus + .select-border,
+        .oasis-textarea:focus + .textarea-border {
+            opacity: 1;
+        }
+        
+        .input-glow, .select-glow, .textarea-glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .oasis-input:focus + .input-border + .input-glow,
+        .oasis-select:focus + .select-border + .select-glow,
+        .oasis-textarea:focus + .textarea-border + .textarea-glow {
+            opacity: 1;
+        }
+        
+        .select-arrow {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(232, 245, 232, 0.7);
+            font-size: 1.2rem;
+            pointer-events: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .oasis-select:focus + .select-border + .select-glow + .select-arrow {
+            transform: translateY(-50%) rotate(180deg);
+        }
+        
+        .full-width {
+            grid-column: 1 / -1;
+        }
+        
+        .submit-wrapper {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .oasis-submit-button {
+            position: relative;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 50%, #CDDC39 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            box-shadow: 
+                0 8px 25px rgba(76, 175, 80, 0.4),
+                inset 0 2px 10px rgba(255, 255, 255, 0.2);
+        }
+        
+        .oasis-submit-button:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 
+                0 12px 35px rgba(76, 175, 80, 0.6),
+                inset 0 2px 15px rgba(255, 255, 255, 0.3);
+        }
+        
+        .button-content {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .button-icon {
+            font-size: 1.4rem;
+            animation: pulseGlow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.3) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5)); }
+        }
+        
+        .button-ripple {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 70%);
+            transition: transform 0.6s ease;
+        }
+        
+        .oasis-submit-button:hover .button-ripple {
+            transform: translate(-50%, -50%) scale(1);
+        }
+        
+        .button-petals {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+        }
+        
+        .petal {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50% 0 50% 50%;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+        
+        .petal-1 { top: 20%; left: 15%; transform: rotate(45deg); }
+        .petal-2 { top: 60%; right: 20%; transform: rotate(135deg); }
+        .petal-3 { bottom: 30%; left: 25%; transform: rotate(225deg); }
+        
+        .oasis-submit-button:hover .petal {
+            opacity: 1;
+            animation: petalFloat 3s ease-in-out infinite;
+        }
+        
+        @keyframes petalFloat {
+            0%, 100% { transform: rotate(45deg) translateY(0); }
+            50% { transform: rotate(45deg) translateY(-15px); }
+        }
+        
+        .floating-rumduol {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .rumduol {
+            position: absolute;
+        }
+        
+        .rumduol-1 { top: 5%; left: 3%; }
+        .rumduol-2 { top: 85%; right: 3%; }
+        .rumduol-3 { bottom: 10%; left: 3%; }
+        .rumduol-4 { top: 30%; right: 8%; }
+        .rumduol-5 { top: 65%; left: 8%; }
+        
+        /* Bottom corner Rumduol flowers - messy scattered positioning */
+        .rumduol-bottom-left-1 { bottom: 3%; left: 1%; }
+        .rumduol-bottom-left-2 { bottom: 18%; left: 9%; }
+        .rumduol-bottom-right-1 { bottom: 8%; right: 2%; }
+        .rumduol-bottom-right-2 { bottom: 12%; right: 11%; }
+        
+        .rumduol-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 12px;
+            height: 12px;
+            background: #FFD700; /* Golden center */
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+            z-index: 2;
+        }
+        
+        .rumduol-petal {
+            position: absolute;
+            width: 20px;
+            height: 25px;
+            background: linear-gradient(135deg, #FFD700, #FFA500); /* Golden yellow gradient */
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.9;
+            box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+        }
+        
+        .rumduol-petal.petal-1 { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); }
+        .rumduol-petal.petal-2 { top: 50%; right: 0; transform: translateY(-50%) rotate(72deg); }
+        .rumduol-petal.petal-3 { bottom: 0; left: 50%; transform: translateX(-50%) rotate(144deg); }
+        .rumduol-petal.petal-4 { top: 50%; left: 0; transform: translateY(-50%) rotate(216deg); }
+        .rumduol-petal.petal-5 { top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(288deg); }
+        
+        /* Rumduol floating animation - RANDOMIZED */
+        .rumduol {
+            animation: rumduolFloatRandom 20s infinite ease-in-out;
+        }
+        
+        @keyframes rumduolFloatRandom {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg) scale(1); 
+                opacity: 0.8;
+            }
+            15% { 
+                transform: translateY(-12px) rotate(45deg) scale(1.03); 
+                opacity: 0.95;
+            }
+            30% { 
+                transform: translateY(-18px) rotate(120deg) scale(0.98); 
+                opacity: 0.85;
+            }
+            45% { 
+                transform: translateY(-8px) rotate(200deg) scale(1.07); 
+                opacity: 1;
+            }
+            60% { 
+                transform: translateY(-22px) rotate(270deg) scale(0.93); 
+                opacity: 0.9;
+            }
+            75% { 
+                transform: translateY(-14px) rotate(315deg) scale(1.02); 
+                opacity: 0.97;
+            }
+            90% { 
+                transform: translateY(-6px) rotate(350deg) scale(0.96); 
+                opacity: 0.88;
+            }
+        }
+        
+        /* Gentle petal shimmer effect */
+        .rumduol-petal {
+            animation: petalShimmer 4s infinite ease-in-out;
+        }
+        
+        .rumduol-petal.petal-1 { animation-delay: 0s; }
+        .rumduol-petal.petal-2 { animation-delay: 0.3s; }
+        .rumduol-petal.petal-3 { animation-delay: 0.6s; }
+        .rumduol-petal.petal-4 { animation-delay: 0.9s; }
+        .rumduol-petal.petal-5 { animation-delay: 1.2s; }
+        
+        @keyframes petalShimmer {
+            0%, 100% { 
+                background: linear-gradient(135deg, #FFD700, #FFA500);
+                box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+            }
+            50% { 
+                background: linear-gradient(135deg, #FFEC8B, #FFD700);
+                box-shadow: 0 2px 12px rgba(255, 236, 139, 0.6);
+            }
+        }
+        
+        /* White Jasmine Flowers */
+        .floating-jasmine {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .jasmine {
+            position: absolute;
+        }
+        
+        .jasmine-1 { top: 18%; right: 5%; }
+        .jasmine-2 { top: 78%; left: 5%; }
+        .jasmine-3 { bottom: 18%; right: 8%; }
+        .jasmine-4 { top: 48%; left: 3%; }
+        
+        /* Bottom corner Jasmine flowers - messy scattered positioning */
+        .jasmine-bottom-left-1 { bottom: 11%; left: 6%; }
+        .jasmine-bottom-left-2 { bottom: 5%; left: 14%; }
+        .jasmine-bottom-right-1 { bottom: 15%; right: 5%; }
+        .jasmine-bottom-right-2 { bottom: 7%; right: 13%; }
+        
+        .jasmine-bud {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background: #F5F5F5; /* Soft white center */
+            border-radius: 50%;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+            z-index: 2;
+        }
+        
+        .jasmine-petal {
+            position: absolute;
+            width: 12px;
+            height: 16px;
+            background: linear-gradient(135deg, #FFFFFF, #F8F8F8); /* Pure white gradient */
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.85;
+            box-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+        }
+        
+        /* Jasmine 8-petal arrangement */
+        .jasmine-petal.j-petal-1 { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); }
+        .jasmine-petal.j-petal-2 { top: 15%; right: 0; transform: translateY(-50%) rotate(45deg); }
+        .jasmine-petal.j-petal-3 { top: 50%; right: 0; transform: translateY(-50%) rotate(90deg); }
+        .jasmine-petal.j-petal-4 { bottom: 15%; right: 0; transform: translateY(50%) rotate(135deg); }
+        .jasmine-petal.j-petal-5 { bottom: 0; left: 50%; transform: translateX(-50%) rotate(180deg); }
+        .jasmine-petal.j-petal-6 { bottom: 15%; left: 0; transform: translateY(50%) rotate(225deg); }
+        .jasmine-petal.j-petal-7 { top: 50%; left: 0; transform: translateY(-50%) rotate(270deg); }
+        .jasmine-petal.j-petal-8 { top: 15%; left: 0; transform: translateY(-50%) rotate(315deg); }
+        
+        /* Jasmine floating animation - RANDOMIZED different pattern */
+        .jasmine {
+            animation: jasmineFloatRandom 18s infinite ease-in-out;
+        }
+        
+        @keyframes jasmineFloatRandom {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg) scale(1); 
+                opacity: 0.7;
+            }
+            20% { 
+                transform: translateY(-10px) rotate(60deg) scale(1.02); 
+                opacity: 0.85;
+            }
+            35% { 
+                transform: translateY(-20px) rotate(150deg) scale(0.95); 
+                opacity: 0.75;
+            }
+            55% { 
+                transform: translateY(-5px) rotate(240deg) scale(1.05); 
+                opacity: 0.92;
+            }
+            70% { 
+                transform: translateY(-16px) rotate(290deg) scale(0.98); 
+                opacity: 0.82;
+            }
+            85% { 
+                transform: translateY(-12px) rotate(330deg) scale(1.01); 
+                opacity: 0.88;
+            }
+        }
+        
+        /* Gentle jasmine petal shimmer */
+        .jasmine-petal {
+            animation: jasmineShimmer 5s infinite ease-in-out;
+        }
+        
+        .jasmine-petal.j-petal-1 { animation-delay: 0s; }
+        .jasmine-petal.j-petal-2 { animation-delay: 0.2s; }
+        .jasmine-petal.j-petal-3 { animation-delay: 0.4s; }
+        .jasmine-petal.j-petal-4 { animation-delay: 0.6s; }
+        .jasmine-petal.j-petal-5 { animation-delay: 0.8s; }
+        .jasmine-petal.j-petal-6 { animation-delay: 1.0s; }
+        .jasmine-petal.j-petal-7 { animation-delay: 1.2s; }
+        .jasmine-petal.j-petal-8 { animation-delay: 1.4s; }
+        
+        @keyframes jasmineShimmer {
+            0%, 100% { 
+                background: linear-gradient(135deg, #FFFFFF, #F8F8F8);
+                box-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+            }
+            50% { 
+                background: linear-gradient(135deg, #FFFFFF, #FAFAFA);
+                box-shadow: 0 1px 10px rgba(255, 255, 255, 0.9);
+            }
+        }
+        
+        /* Responsive adjustments - Khmer Version */
+        @media (max-width: 992px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .oasis-title {
+                font-size: 2.6rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .garden-oasis-section {
+                padding: 70px 0;
+            }
+            
+            .oasis-form-wrapper {
+                padding: 25px;
+                margin: 0 15px;
+            }
+            
+            .oasis-title {
+                font-size: 2.2rem;
+            }
+            
+            .oasis-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .oasis-input, .oasis-select, .oasis-textarea {
+                padding: 12px 15px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .oasis-form-wrapper {
+                padding: 20px;
+                margin: 0 10px;
+                border-radius: 20px;
+            }
+            
+            .oasis-title {
+                font-size: 1.9rem;
+            }
+            
+            .oasis-submit-button {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+            .reservation-pavilion-section {
+                padding: 80px 0;
+            }
+            
+            .pavilion-glass-box {
+                padding: 25px;
+                margin: 0 15px;
+            }
+            
+            .pavilion-title {
+                font-size: 2.3rem;
+            }
+            
+            .pavilion-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .glass-input, .glass-select, .glass-textarea {
+                padding: 12px 15px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .pavilion-glass-box {
+                padding: 20px;
+                margin: 0 10px;
+                border-radius: 20px;
+            }
+            
+            .pavilion-title {
+                font-size: 2rem;
+            }
+            
+            .pavilion-submit-button {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+        @media (max-width: 768px) {
+            .contact-details-area {
+                padding: 80px 0;
+            }
+            
+            .contact-form-section {
+                padding: 60px 0;
+            }
+            
+            .details-title {
+                font-size: 2.5rem;
+            }
+            
+            .details-subtitle {
+                font-size: 1.1rem;
+                padding: 0 20px;
+            }
+            
+            .reservation-header-title {
+                font-size: 2.2rem;
+                padding: 20px 40px;
+            }
+            
+            .details-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 25px;
+                max-width: 1400px;
+            }
+            
+            .contact-form {
+                padding: 2rem;
+                margin: 0 20px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .detail-card {
+                padding: 25px;
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .card-icon {
+                margin: 0 auto 20px;
+            }
+        }
+        }
+        
+        @media (max-width: 480px) {
+            .details-title {
+                font-size: 2.2rem;
+            }
+            
+            .reservation-header-title {
+                font-size: 1.8rem;
+                padding: 18px 30px;
+            }
+            
+            .details-grid {
+                grid-template-columns: 1fr;
+                max-width: 350px;
+            }
+            
+            .contact-form {
+                padding: 1.5rem;
+                margin: 0 15px;
+            }
+            
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                font-size: 1rem;
+                padding: 1rem;
+            }
+            
+            .detail-card {
+                padding: 20px;
+            }
+            
+            .card-title {
+                font-size: 1.4rem;
+            }
+            
+            .card-info {
+                font-size: 1rem;
+            }
+            
+            .neon-reservation-button {
+                font-size: 1.1rem;
+                padding: 15px 30px;
+            }
+        }
+        /* Museum Garden Design */
+        .museum-garden-accent {
+            position: absolute;
+            top: -85px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 240px;
+            height: 70px;
+            z-index: 5;
+        }
+        
+        .elegant-topiary {
+            position: absolute;
+            width: 30px;
+            height: 55px;
+        }
+        
+        .topiary-central { top: 8px; left: 50%; transform: translateX(-50%); }
+        
+        .topiary-trunk {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 40px;
+            background: linear-gradient(to right, 
+                #4E342E 0%, 
+                #5D4037 50%, 
+                #6D4C41 100%);
+            border-radius: 3px;
+            box-shadow: 
+                -0.7px 0 1.5px rgba(0, 0, 0, 0.4) inset,
+                0.7px 0 1.5px rgba(109, 76, 65, 0.5);
+        }
+        
+        .refined-sphere {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 30px;
+            background: radial-gradient(circle, 
+                #388E3C 0%, 
+                #2E7D32 40%, 
+                #1B5E20 70%, 
+                #0D4D1B 100%);
+            border-radius: 50%;
+            box-shadow: 
+                0 3px 6px rgba(0, 0, 0, 0.3),
+                inset -3px -3px 6px rgba(56, 142, 60, 0.4),
+                inset 3px 3px 6px rgba(29, 94, 32, 0.3);
+        }
+        
+        .pruned-leaf {
+            position: absolute;
+            width: 9px;
+            height: 14px;
+            background: linear-gradient(135deg, 
+                #388E3C 0%, 
+                #66BB6A 100%);
+            border-radius: 45% 55% 45% 55%;
+            opacity: 0.95;
+        }
+        
+        .leaf-north { top: -4px; left: 50%; transform: translateX(-50%) rotate(0deg); }
+        .leaf-northeast { top: 25%; right: -2px; transform: translateY(-50%) rotate(45deg); }
+        .leaf-east { top: 50%; right: -4px; transform: translateY(-50%) rotate(90deg); }
+        .leaf-southeast { bottom: 25%; right: -2px; transform: translateY(50%) rotate(135deg); }
+        .leaf-south { bottom: -4px; left: 50%; transform: translateX(-50%) rotate(180deg); }
+        .leaf-southwest { bottom: 25%; left: -2px; transform: translateY(50%) rotate(225deg); }
+        .leaf-west { top: 50%; left: -4px; transform: translateY(-50%) rotate(270deg); }
+        .leaf-northwest { top: 25%; left: -2px; transform: translateY(-50%) rotate(315deg); }
+        
+        .ornate-podium {
+            position: absolute;
+            width: 35px;
+            height: 40px;
+        }
+        
+        .podium-left { top: 20px; left: 20%; }
+        .podium-right { top: 22px; right: 25%; height: 38px; }
+        
+        .podium-platform {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 28px;
+            height: 10px;
+            background: linear-gradient(135deg, 
+                #8D6E63 0%, 
+                #795548 100%);
+            border-radius: 4px;
+            box-shadow: 
+                inset -1.5px -1.5px 3px rgba(0, 0, 0, 0.4),
+                0 2px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .classical-figure {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 22px;
+            height: 28px;
+        }
+        
+        .figure-standing {
+            height: 30px;
+        }
+        
+        .figure-seated {
+            height: 25px;
+        }
+        
+        .figure-head {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 10px;
+            background: linear-gradient(135deg, 
+                #E0E0E0 0%, 
+                #CCCCCC 50%, 
+                #B0B0B0 100%);
+            border-radius: 50% 50% 45% 45%;
+            box-shadow: 
+                inset -0.7px -0.7px 1.5px rgba(0, 0, 0, 0.15),
+                0 0.7px 1.5px rgba(0, 0, 0, 0.15);
+        }
+        
+        .figure-torso {
+            position: absolute;
+            top: 9px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 14px;
+            height: 14px;
+            background: linear-gradient(135deg, 
+                #E0E0E0 0%, 
+                #CCCCCC 100%);
+            border-radius: 50% 50% 35% 35%;
+        }
+        
+        .figure-base {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 18px;
+            height: 4px;
+            background: linear-gradient(to right, 
+                #BDBDBD 0%, 
+                #9E9E9E 50%, 
+                #757575 100%);
+            border-radius: 2px;
+        }
+        
+        .figure-upper-body {
+            position: absolute;
+            top: 9px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px;
+            height: 10px;
+            background: linear-gradient(135deg, 
+                #E0E0E0 0%, 
+                #CCCCCC 100%);
+            border-radius: 50% 50% 40% 40%;
+        }
+        
+        .figure-lower-body {
+            position: absolute;
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 4px;
+            background: linear-gradient(135deg, 
+                #CCCCCC 0%, 
+                #BDBDBD 100%);
+            border-radius: 3px 3px 2px 2px;
+        }
+        
+        .figure-seat {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 3px;
+            background: linear-gradient(to right, 
+                #BDBDBD 0%, 
+                #9E9E9E 50%, 
+                #616161 100%);
+            border-radius: 1.5px;
+        }
+        
+        .formal-garden-arrangement {
+            position: absolute;
+            top: 35px;
+            right: 8%;
+            width: 55px;
+            height: 25px;
+        }
+        
+        .geometric-planter {
+            position: absolute;
+            width: 25px;
+            height: 20px;
+        }
+        
+        .planter-north { top: 0; left: 0; }
+        .planter-south { top: 3px; right: 0; }
+        
+        .planter-frame {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 14px;
+            background: linear-gradient(135deg, 
+                #8D6E63 0%, 
+                #6D4C41 100%);
+            border-radius: 4px 4px 3px 3px;
+            box-shadow: 
+                inset -1.5px -1.5px 3px rgba(0, 0, 0, 0.3),
+                0 1.5px 2px rgba(0, 0, 0, 0.2);
+        }
+        
+        .structured-plant {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 18px;
+            height: 18px;
+        }
+        
+        .main-stem {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 14px;
+            background: linear-gradient(to top, 
+                #4E342E 0%, 
+                #795548 100%);
+            border-radius: 1.5px;
+        }
+        
+        .symmetric-leaf {
+            position: absolute;
+            width: 7px;
+            height: 9px;
+            background: linear-gradient(135deg, 
+                #388E3C 0%, 
+                #66BB6A 100%);
+            border-radius: 55% 45% 55% 45%;
+            opacity: 0.95;
+        }
+        
+        .leaf-first { top: 0; left: 50%; transform: translateX(-50%) rotate(-20deg); }
+        .leaf-second { top: 6px; right: -1px; transform: translateY(-50%) rotate(20deg); }
+        .leaf-third { bottom: 3px; left: 50%; transform: translateX(-50%) rotate(15deg); }
+        
+        .grand-arch {
+            position: absolute;
+            top: -18px;
+            left: 3%;
+            width: 45px;
+            height: 28px;
+        }
+        
+        .arch-main { left: 50%; transform: translateX(-50%); }
+        
+        .pillar-support {
+            position: absolute;
+            bottom: 0;
+            width: 4px;
+            height: 22px;
+            background: linear-gradient(135deg, 
+                #8D6E63 0%, 
+                #6D4C41 100%);
+            border-radius: 2px;
+        }
+        
+        .pillar-left { left: 0; }
+        .pillar-right { right: 0; }
+        
+        .arch-beam {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 38px;
+            height: 4px;
+            background: linear-gradient(to right, 
+                #6D4C41 0%, 
+                #795548 50%, 
+                #8D6E63 100%);
+            border-radius: 3px;
+        }
+        
+        .decorative-element {
+            position: absolute;
+            top: -3px;
+            width: 5px;
+            height: 5px;
+            background: radial-gradient(circle, 
+                #FFCA28 0%, 
+                #FFB300 50%, 
+                #FF8F00 100%);
+            border-radius: 50%;
+            box-shadow: 0 0 3px rgba(255, 202, 40, 0.7);
+        }
+        
+        .element-one { left: 0; }
+        .element-two { left: 30%; }
+        .element-three { left: 60%; }
+        .element-four { right: 0; }
+        
+        /* Museum garden elegant animation */
+        .museum-garden-accent {
+            animation: museumDisplay 15s infinite ease-in-out;
+        }
+        
+        @keyframes museumDisplay {
+            0%, 100% { transform: translateX(-50%) rotate(0deg); }
+            25% { transform: translateX(-50%) rotate(0.5deg); }
+            50% { transform: translateX(-50%) rotate(0deg); }
+            75% { transform: translateX(-50%) rotate(-0.5deg); }
+        }
+        
+        .pruned-leaf, .symmetric-leaf {
+            animation: formalFlutter 7s infinite ease-in-out;
+        }
+        
+        .topiary-central .pruned-leaf { animation-delay: 0s; }
+        .planter-north .symmetric-leaf { animation-delay: 1s; }
+        .planter-south .symmetric-leaf { animation-delay: 1.5s; }
+        
+        @keyframes formalFlutter {
+            0%, 100% { transform: var(--initial-transform) scale(1); }
+            50% { transform: var(--initial-transform) scale(1.03); }
+        }
+        
+        .arch-ornament {
+            animation: ornamentGlow 5s infinite ease-in-out;
+        }
+        
+        .ornament-1 { animation-delay: 0s; }
+        .ornament-2 { animation-delay: 0.3s; }
+        .ornament-3 { animation-delay: 0.6s; }
+        
+        @keyframes ornamentGlow {
+            0%, 100% { 
+                background: radial-gradient(circle, #FFD54F, #FFCA28, #FFB300);
+                box-shadow: 0 0 2px rgba(255, 213, 79, 0.6);
+            }
+            50% { 
+                background: radial-gradient(circle, #FFF176, #FFD54F, #FFCA28);
+                box-shadow: 0 0 4px rgba(255, 241, 118, 0.8);
+            }
+        }
+        
+        /* Random 3D Falling Leaves Effect - Full Coverage */
+        .falling-leaves {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+
+        
+        .leaf-3d::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            background: #228B22;
+            border-radius: 50%;
+            box-shadow: 0 0 5px rgba(34, 139, 34, 0.8);
+        }
+        
+        /* 28 leaves with completely random falling */
+        .leaf-3d {
+            position: absolute;
+            background: linear-gradient(135deg, #8B4513, #A0522D, #CD853F);
+            border-radius: 50% 0 50% 50%;
+            transform: rotate(45deg);
+            opacity: 0.7;
+            box-shadow: 
+                2px 2px 8px rgba(139, 69, 19, 0.6),
+                inset -2px -2px 4px rgba(255, 255, 255, 0.3);
+            animation: fallRandom 15s linear infinite;
+            will-change: transform, opacity;
+            backface-visibility: hidden;
+            transform-style: preserve-3d;
+        }
+        
+        /* Random positioning will be handled by JavaScript */
+        .leaf-3d:nth-child(1) { width: 22px; height: 22px; }
+        .leaf-3d:nth-child(2) { width: 28px; height: 28px; }
+        .leaf-3d:nth-child(3) { width: 20px; height: 20px; }
+        .leaf-3d:nth-child(4) { width: 26px; height: 26px; }
+        .leaf-3d:nth-child(5) { width: 24px; height: 24px; }
+        .leaf-3d:nth-child(6) { width: 23px; height: 23px; }
+        .leaf-3d:nth-child(7) { width: 25px; height: 25px; }
+        .leaf-3d:nth-child(8) { width: 21px; height: 21px; }
+        .leaf-3d:nth-child(9) { width: 27px; height: 27px; }
+        .leaf-3d:nth-child(10) { width: 23px; height: 23px; }
+        .leaf-3d:nth-child(11) { width: 26px; height: 26px; }
+        .leaf-3d:nth-child(12) { width: 22px; height: 22px; }
+        .leaf-3d:nth-child(13) { width: 24px; height: 24px; }
+        .leaf-3d:nth-child(14) { width: 20px; height: 20px; }
+        .leaf-3d:nth-child(15) { width: 25px; height: 25px; }
+        .leaf-3d:nth-child(16) { width: 24px; height: 24px; }
+        .leaf-3d:nth-child(17) { width: 21px; height: 21px; }
+        .leaf-3d:nth-child(18) { width: 26px; height: 26px; }
+        .leaf-3d:nth-child(19) { width: 23px; height: 23px; }
+        .leaf-3d:nth-child(20) { width: 27px; height: 27px; }
+        .leaf-3d:nth-child(21) { width: 22px; height: 22px; }
+        .leaf-3d:nth-child(22) { width: 24px; height: 24px; }
+        .leaf-3d:nth-child(23) { width: 21px; height: 21px; }
+        .leaf-3d:nth-child(24) { width: 26px; height: 26px; }
+        .leaf-3d:nth-child(25) { width: 20px; height: 20px; }
+        .leaf-3d:nth-child(26) { width: 25px; height: 25px; }
+        .leaf-3d:nth-child(27) { width: 23px; height: 23px; }
+        .leaf-3d:nth-child(28) { width: 28px; height: 28px; }
+        
+        /* New Maple Leaf Styles */
+        .maple-leaf {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, #e74c3c 0%, #f39c12 50%, #d35400 100%);
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            opacity: 0.9;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+            z-index: 2;
+        }
+        
+        /* New Golden Leaf Styles */
+        .golden-leaf {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF8C00 100%);
+            border-radius: 50% 40% 60% 30% / 40% 60% 30% 50%;
+            opacity: 0.85;
+            filter: drop-shadow(0 2px 6px rgba(255, 215, 0, 0.4));
+            z-index: 2;
+            animation: goldenShimmer 3s infinite alternate;
+        }
+        
+        @keyframes goldenShimmer {
+            0% { 
+                box-shadow: 0 0 5px rgba(255, 215, 0, 0.3), 
+                           inset 0 0 8px rgba(255, 255, 255, 0.4);
+                filter: drop-shadow(0 2px 6px rgba(255, 215, 0, 0.4)) brightness(1);
+            }
+            100% { 
+                box-shadow: 0 0 15px rgba(255, 215, 0, 0.6), 
+                           inset 0 0 12px rgba(255, 255, 255, 0.7);
+                filter: drop-shadow(0 2px 6px rgba(255, 215, 0, 0.6)) brightness(1.2);
+            }
+        }
+        
+        @keyframes fallRandom {
+            0% {
+                transform: rotate(0deg) translateY(-250px) translateX(0);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.8;
+            }
+            25% {
+                transform: rotate(20deg) translateY(35vh) translateX(10px);
+            }
+            50% {
+                transform: rotate(-15deg) translateY(70vh) translateX(-15px);
+            }
+            75% {
+                transform: rotate(10deg) translateY(100vh) translateX(5px);
+            }
+            90% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: rotate(-5deg) translateY(150vh) translateX(var(--random-x, 30px));
+                opacity: 0;
+            }
+        }
+        
+        @keyframes fallMaple {
+            0% {
+                transform: rotate(0deg) translateY(-220px) translateX(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.9;
+            }
+            20% {
+                transform: rotate(30deg) translateY(40vh) translateX(20px);
+            }
+            40% {
+                transform: rotate(-25deg) translateY(75vh) translateX(-25px);
+            }
+            60% {
+                transform: rotate(20deg) translateY(105vh) translateX(15px);
+            }
+            80% {
+                transform: rotate(-15deg) translateY(130vh) translateX(-10px);
+                opacity: 0.9;
+            }
+            100% {
+                transform: rotate(10deg) translateY(160vh) translateX(var(--random-x, 40px));
+                opacity: 0;
+            }
+        }
+        
+        @keyframes fallGolden {
+            0% {
+                transform: rotate(0deg) translateY(-250px) translateX(0);
+                opacity: 0;
+            }
+            12% {
+                opacity: 0.85;
+            }
+            25% {
+                transform: rotate(40deg) translateY(45vh) translateX(15px);
+            }
+            50% {
+                transform: rotate(-30deg) translateY(80vh) translateX(-20px);
+            }
+            70% {
+                transform: rotate(25deg) translateY(110vh) translateX(10px);
+            }
+            88% {
+                opacity: 0.85;
+            }
+            100% {
+                transform: rotate(-20deg) translateY(160vh) translateX(var(--random-x, 35px));
+                opacity: 0;
+            }
+        }
+        
+        @keyframes fallFromSide {
+            0% {
+                transform: rotate(0deg) translateX(0) translateY(-50px);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.8;
+            }
+            30% {
+                transform: rotate(25deg) translateX(30px) translateY(25vh);
+            }
+            60% {
+                transform: rotate(-20deg) translateX(60px) translateY(55vh);
+            }
+            85% {
+                transform: rotate(15deg) translateX(90px) translateY(80vh);
+                opacity: 0.8;
+            }
+            100% {
+                transform: rotate(-10deg) translateX(120px) translateY(100vh);
+                opacity: 0;
+            }
+        }
+        
+        @keyframes gentleSway {
+            0%, 100% {
+                transform: rotate(-5deg);
+            }
+            25% {
+                transform: rotate(8deg);
+            }
+            50% {
+                transform: rotate(-3deg);
+            }
+            75% {
+                transform: rotate(6deg);
+            }
+        }
+        
+        /* New Sakura Leaf Styles */
+        .sakura-leaf {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background: linear-gradient(135deg, #ffb6c1 0%, #ffc0cb 50%, #ff69b4 100%);
+            border-radius: 50% 40% 60% 30% / 40% 60% 30% 50%;
+            opacity: 0.9;
+            filter: drop-shadow(0 2px 4px rgba(255, 182, 193, 0.5));
+            z-index: 2;
+            animation: sakuraDrift 4s infinite ease-in-out, fallSakura 20s linear infinite;
+            will-change: transform, opacity;
+            backface-visibility: hidden;
+            transform-style: preserve-3d;
+        }
+        
+        @keyframes sakuraDrift {
+            0%, 100% { transform: translateX(0px); }
+            25% { transform: translateX(5px); }
+            50% { transform: translateX(-3px); }
+            75% { transform: translateX(4px); }
+        }
+        
+        @keyframes fallSakura {
+            0% {
+                transform: rotate(0deg) translateY(-280px) translateX(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.9;
+            }
+            20% {
+                transform: rotate(25deg) translateY(40vh) translateX(15px);
+            }
+            45% {
+                transform: rotate(-20deg) translateY(80vh) translateX(-20px);
+            }
+            70% {
+                transform: rotate(15deg) translateY(120vh) translateX(10px);
+            }
+            90% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: rotate(-15deg) translateY(180vh) translateX(var(--random-x, 30px));
+                opacity: 0;
+            }
+        }
+        
+        /* Position flowers directly ON input boxes - EXACT ORIGINAL STYLE */
+        /* Adjusted positioning for full flower visibility */
+        .rumduol-name-flower { top: 140px; left: 25px; }
+        .jasmine-email-flower { top: 230px; right: 25px; }
+        .rumduol-phone-flower { top: 320px; left: 25px; }
+        .jasmine-date-flower { top: 440px; left: 25px; }
+        .rumduol-time-flower { top: 440px; right: 25px; }
+        .jasmine-guests-flower { top: 530px; right: 25px; }
+        
+        /* Decorative flowers near title area */
+        .rumduol-title-1 { top: 80px; left: 50px; }
+        .rumduol-title-2 { top: 80px; right: 50px; }
+        .jasmine-title-1 { top: 100px; left: 100px; }
+        .jasmine-title-2 { top: 100px; right: 100px; }
+        
+        .title-flowers {
+            z-index: 250; /* Behind form but above background */
+        }
+        
+        /* Ensure flowers are visible on form */
+        .floating-rumduol, .floating-jasmine {
+            z-index: 300;
+        }
+        
+        /* Make form elements interactive */
+        .oasis-input, .oasis-select, .oasis-textarea {
+            position: relative;
+            z-index: 400;
+        }
+        
+        /* AUTHENTIC: Original Style Flowers Directly ON Input Boxes */
+        .input-flower-container {
+            position: absolute;
+            pointer-events: none;
+            z-index: 300;
+            width: 40px;
+            height: 40px;
+        }
+        
+        /* Position flowers directly ON input boxes */
+        .name-flower { top: 135px; left: 15px; }
+        .email-flower { top: 225px; right: 15px; }
+        .phone-flower { top: 315px; left: 15px; }
+        .date-flower { top: 435px; left: 15px; }
+        .time-flower { top: 435px; right: 15px; }
+        .guests-flower { top: 525px; right: 15px; }
+        
+        /* Authentic Rumduol Flower Styles */
+        .rumduol-input-flower .rumduol-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 12px;
+            height: 12px;
+            background: #FFD700; /* Golden center */
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+            z-index: 2;
+        }
+        
+        .rumduol-input-flower .rumduol-petal {
+            position: absolute;
+            width: 20px;
+            height: 25px;
+            background: linear-gradient(135deg, #FFD700, #FFA500); /* Golden yellow gradient */
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.9;
+            box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+        }
+        
+        .rumduol-input-flower .rumduol-petal.petal-1 { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); }
+        .rumduol-input-flower .rumduol-petal.petal-2 { top: 50%; right: 0; transform: translateY(-50%) rotate(72deg); }
+        .rumduol-input-flower .rumduol-petal.petal-3 { bottom: 0; left: 50%; transform: translateX(-50%) rotate(144deg); }
+        .rumduol-input-flower .rumduol-petal.petal-4 { top: 50%; left: 0; transform: translateY(-50%) rotate(216deg); }
+        .rumduol-input-flower .rumduol-petal.petal-5 { top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(288deg); }
+        
+        /* Authentic Jasmine Flower Styles */
+        .jasmine-input-flower .jasmine-bud {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background: #F5F5F5; /* Soft white center */
+            border-radius: 50%;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+            z-index: 2;
+        }
+        
+        .jasmine-input-flower .jasmine-petal {
+            position: absolute;
+            width: 12px;
+            height: 16px;
+            background: linear-gradient(135deg, #FFFFFF, #F8F8F8); /* Pure white gradient */
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.85;
+            box-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+        }
+        
+        .jasmine-input-flower .jasmine-petal.j-petal-1 { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-2 { top: 15%; right: 0; transform: translateY(-50%) rotate(45deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-3 { top: 50%; right: 0; transform: translateY(-50%) rotate(90deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-4 { bottom: 15%; right: 0; transform: translateY(50%) rotate(135deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-5 { bottom: 0; left: 50%; transform: translateX(-50%) rotate(180deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-6 { bottom: 15%; left: 0; transform: translateY(50%) rotate(225deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-7 { top: 50%; left: 0; transform: translateY(-50%) rotate(270deg); }
+        .jasmine-input-flower .jasmine-petal.j-petal-8 { top: 15%; left: 0; transform: translateY(-50%) rotate(315deg); }
+        
+        /* Gentle animation to match original style */
+        .rumduol-input-flower {
+            animation: inputFlowerFloat 6s infinite ease-in-out;
+        }
+        
+        .jasmine-input-flower {
+            animation: inputFlowerFloat 6s infinite ease-in-out reverse;
+        }
+        
+        @keyframes inputFlowerFloat {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg) scale(1); 
+                opacity: 0.8;
+            }
+            50% { 
+                transform: translateY(-8px) rotate(15deg) scale(1.1); 
+                opacity: 1;
+            }
+        }
+        
+        /* Petal shimmer effects */
+        .rumduol-input-flower .rumduol-petal {
+            animation: inputPetalShimmer 4s infinite ease-in-out;
+        }
+        
+        .jasmine-input-flower .jasmine-petal {
+            animation: inputJasmineShimmer 5s infinite ease-in-out;
+        }
+        
+        /* Force override - Smartphone Responsive Design - Stack contact cards vertically */
+        @media (max-width: 768px) {
+            .details-grid {
+                grid-template-columns: 1fr !important;
+                gap: 20px !important;
+                max-width: 500px !important;
+                margin: 0 auto !important;
+                padding: 0 15px !important;
+            }
+            
+            .detail-card {
+                padding: 25px 20px !important;
+            }
+            
+            .details-title {
+                font-size: 2.5rem !important;
+            }
+            
+            .details-subtitle {
+                font-size: 1.1rem !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .details-grid {
+                max-width: 100% !important;
+                padding: 0 10px !important;
+                grid-template-columns: 1fr !important;
+            }
+            
+            .detail-card {
+                padding: 20px 15px !important;
+            }
+            
+            .details-title {
+                font-size: 2rem !important;
+            }
+            
+            .details-subtitle {
+                font-size: 1rem !important;
+            }
+        }
+    </style>
+
+    <script src="../js/dropdown-lang.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        // Optimized smooth falling leaves system
+        document.addEventListener('DOMContentLoaded', function() {
+            const leaves = document.querySelectorAll('.leaf-3d');
+            const mapleLeaves = document.querySelectorAll('.maple-leaf');
+            const goldenLeaves = document.querySelectorAll('.golden-leaf');
+            const sakuraLeaves = document.querySelectorAll('.sakura-leaf');
+            
+            // Pre-calculate random values to reduce computation
+            const randomValues = [];
+            for (let i = 0; i < leaves.length; i++) {
+                randomValues.push({
+                    x: Math.random() * 100,
+                    y: -250 - Math.random() * 200,
+                    duration: 15 + Math.random() * 15, // 15-30 seconds
+                    delay: Math.random() * 15, // 0-15 seconds
+                    drift: (Math.random() - 0.5) * 120
+                });
+            }
+            
+            // Random values for maple leaves
+            const mapleValues = [];
+            for (let i = 0; i < mapleLeaves.length; i++) {
+                mapleValues.push({
+                    x: Math.random() * 100,
+                    y: -220 - Math.random() * 180,
+                    duration: 18 + Math.random() * 17, // 18-35 seconds
+                    delay: Math.random() * 12, // 0-12 seconds
+                    drift: (Math.random() - 0.5) * 140
+                });
+            }
+            
+            // Random values for golden leaves
+            const goldenValues = [];
+            for (let i = 0; i < goldenLeaves.length; i++) {
+                goldenValues.push({
+                    x: Math.random() * 100,
+                    y: -250 - Math.random() * 200,
+                    duration: 20 + Math.random() * 20, // 20-40 seconds
+                    delay: Math.random() * 18, // 0-18 seconds
+                    drift: (Math.random() - 0.5) * 130
+                });
+            }
+            
+            // Random values for sakura leaves
+            const sakuraValues = [];
+            for (let i = 0; i < sakuraLeaves.length; i++) {
+                sakuraValues.push({
+                    x: Math.random() * 100,
+                    y: -280 - Math.random() * 220,
+                    duration: 25 + Math.random() * 25, // 25-50 seconds
+                    delay: Math.random() * 15, // 0-15 seconds
+                    drift: (Math.random() - 0.5) * 120
+                });
+            }
+            
+            // Apply animations to original leaves
+            leaves.forEach((leaf, index) => {
+                const rand = randomValues[index];
+                
+                leaf.style.left = `${rand.x}%`;
+                leaf.style.top = `${rand.y}px`;
+                leaf.style.animation = `fallRandom ${rand.duration}s linear infinite`;
+                leaf.style.setProperty('--random-x', `${rand.drift}px`);
+                leaf.style.animationDelay = `${rand.delay}s`;
+                
+                // Add hardware acceleration
+                leaf.style.willChange = 'transform';
+            });
+            
+            // Apply animations to maple leaves
+            mapleLeaves.forEach((leaf, index) => {
+                const rand = mapleValues[index];
+                
+                leaf.style.left = `${rand.x}%`;
+                leaf.style.top = `${rand.y}px`;
+                leaf.style.animation = `fallMaple ${rand.duration}s linear infinite`;
+                leaf.style.setProperty('--random-x', `${rand.drift}px`);
+                leaf.style.animationDelay = `${rand.delay}s`;
+                
+                // Add hardware acceleration
+                leaf.style.willChange = 'transform';
+            });
+            
+            // Apply animations to golden leaves
+            goldenLeaves.forEach((leaf, index) => {
+                const rand = goldenValues[index];
+                
+                leaf.style.left = `${rand.x}%`;
+                leaf.style.top = `${rand.y}px`;
+                leaf.style.animation = `fallGolden ${rand.duration}s linear infinite`;
+                leaf.style.setProperty('--random-x', `${rand.drift}px`);
+                leaf.style.animationDelay = `${rand.delay}s`;
+                
+                // Add hardware acceleration
+                leaf.style.willChange = 'transform';
+            });
+            
+            // Apply animations to sakura leaves
+            sakuraLeaves.forEach((leaf, index) => {
+                const rand = sakuraValues[index];
+                
+                leaf.style.left = `${rand.x}%`;
+                leaf.style.top = `${rand.y}px`;
+                leaf.style.animation = `fallSakura ${rand.duration}s linear infinite`;
+                leaf.style.setProperty('--random-x', `${rand.drift}px`);
+                leaf.style.animationDelay = `${rand.delay}s`;
+                
+                // Add hardware acceleration
+                leaf.style.willChange = 'transform';
+            });
+            
+            // Lighter periodic updates - less frequent and simpler
+            setInterval(() => {
+                [...leaves, ...mapleLeaves, ...goldenLeaves, ...sakuraLeaves].forEach((leaf, index) => {
+                    if (Math.random() > 0.95) { // Only 5% chance to update
+                        // Simple repositioning without recalculating everything
+                        leaf.style.left = `${Math.random() * 100}%`;
+                        leaf.style.top = `${-100 - Math.random() * 100}px`;
+                    }
+                });
+            }, 5000); // Slower updates every 5 seconds
+        });
+    </script>
+    <script>
+        // Simple mailto form submission
+        document.getElementById('reservationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+            const guests = document.getElementById('guests').value;
+            const message = document.getElementById('message').value || 'None';
+            
+            // Get cart data
+            const cartData = JSON.parse(sessionStorage.getItem('cart') || '[]');
+            const totalItems = cartData.reduce((sum, item) => sum + item.quantity, 0);
+            const totalPrice = cartData.reduce((sum, item) => sum + (item.price * item.quantity), 0).toFixed(2);
+            
+            // Build cart items list
+            let cartList = '';
+            if (cartData.length > 0) {
+                cartList = cartData.map(item => 
+                    `- ${item.name} (x${item.quantity}): $${(item.price * item.quantity).toFixed(2)}`
+                ).join('\n');
+            } else {
+                cartList = 'No items in cart';
+            }
+            
+            // Create email body
+            const subject = `New Reservation from ${name}`;
+            const body = `=== RESERVATION REQUEST ===\n\n` +
+                `👤 Name: ${name}\n` +
+                `📧 Email: ${email}\n` +
+                `📱 Phone: ${phone}\n` +
+                `📅 Date: ${date}\n` +
+                `⏰ Time: ${time}\n` +
+                `👥 Guests: ${guests}\n` +
+                `💬 Message: ${message}\n\n` +
+                `=== CART ITEMS (${totalItems}) ===\n` +
+                `${cartList}\n\n` +
+                `💰 Total: $${totalPrice}`;
+            
+            // Open email client
+            window.location.href = `mailto:lengpovsry666@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            // Clear cart and reset form
+            setTimeout(() => {
+                sessionStorage.removeItem('cart');
+                this.reset();
+            }, 1000);
+            
+            // Show thank you message when user returns to the page
+            const handleFocus = () => {
+                alert('អរគុណសម្រាប់ការកក់ទុករបស់អ្នក !');
+                window.removeEventListener('focus', handleFocus);
+            };
+            
+            window.addEventListener('focus', handleFocus);
+        });
+    </script>
+    <script src="../js/chatbot.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ម៉ឺនុយដ៏ល្អបំផុត និងជ្រើសរើសស្រាដែលមានគុណភាព">
+    <title>ម៉ឺនុយ | The Museum Café</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chatbot.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="../index.html">The Museum Café</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">ទំព័រដើម</a></li>
+                <li><a href="menu.html" class="active">ម៉ឺនុយ</a></li>
+                <li><a href="about.html">អំពីយើងខ្ញុំ</a></li>
+                <li><a href="contact.html">ទាក់ទងយើងខ្ញុំ</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn">ភាសា ▼</button>
+                    <div class="dropdown-content">
+                        <a href="#" onclick="switchLanguage('kh')" class="active-lang">ខ្មែរ</a>
+                        <a href="../en/menu.html">English</a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="background-image: url('../images/2.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 60px 20px;">
+        <div class="hero-content">
+            <h2>ម៉ឺនុយរបស់យើង</h2>
+            <p>មុខម្ហូបពិសេសដែលបង្កើតឡើងដោយមេចុងភៅជំនាញ</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Product Cards Section -->
+        <section class="product-cards-section">
+            <div class="container">
+                <div class="product-cards-header">
+                    <h2 class="product-cards-title">ម្ហូបពិសេស</h2>
+                    <p class="product-cards-subtitle">ស្វែងយល់ពីម្ហូបនិងភេសជ្ជៈដែលមានប្រជាប្រិយភាពបំផុតរបស់យើង</p>
+                </div>
+                <div class="products-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card" title="សាច់គោម្រេចខ្មៅកំពត">
+                        <div class="product-image"><img src="../images/BEEF-STEAK-WITH-KAMPOT-PEPPER-SAUCE-20220522114006-530x530.jpg" alt="សាច់គោម្រេចខ្មៅកំពត"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សាច់គោម្រេចខ្មៅកំពត</h3>
+                            <div class="product-price">$10.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 2 -->
+                    <div class="product-card" title="បាយឡុកឡាក់សាច់គោ">
+                        <div class="product-image"><img src="../images/Beef-Lok-Lak-with-Jasmine-Rice-20220607214059-530x530.jpg" alt="បាយឡុកឡាក់សាច់គោ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បាយឡុកឡាក់សាច់គោ</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 3 -->
+                    <div class="product-card" title="អាម៉ុកត្រី">
+                        <div class="product-image"><img src="../images/Fish-Amok-20220607214059-530x530.jpg" alt="អាម៉ុកត្រី"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">អាម៉ុកត្រី</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 4 -->
+                    <div class="product-card" title="ស៉្បាហ្គេតទី កាបូណារា">
+                        <div class="product-image"><img src="../images/Spaghetti-Carbonara-20220607214059-530x530.jpg" alt="ស៉្បាហ្គេតទី កាបូណារា"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ស៉្បាហ្គេតទី កាបូណារា</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 5 -->
+                    <div class="product-card" title="កាហ្វេអូលេត">
+                        <div class="product-image"><img src="../images/Cafe-Au-Lait-20220623220025-530x530.jpg" alt="កាហ្វេអូលេត"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">កាហ្វេអូលេត</h3>
+                            <div class="product-price">$2.75</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 6 -->
+                    <div class="product-card" title="ទឹកការ៉ុត">
+                        <div class="product-image"><img src="../images/Carrot-Juice-20220623220147-530x530.jpg" alt="ទឹកការ៉ុត"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកការ៉ុត</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 7 -->
+                    <div class="product-card" title="ទឹកផ្លែឈើស្រស់ ផ្លែប៉ោម ឪឡឹក">
+                        <div class="product-image"><img src="../images/Fresh-Juice-Apple-Water-Melon-and-Pomegranate-20220607214059-530x530.jpg" alt="ទឹកផ្លែឈើស្រស់ ផ្លែប៉ោម ឪឡឹក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកផ្លែឈើស្រស់ ផ្លែប៉ោម ឪឡឹក</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 8 -->
+                    <div class="product-card" title="សៀវភៅផ្ទះឈើខ្មែរ">
+                        <div class="product-image"><img src="../images/Cambodian-Wooden-House-Book-20220517163050-530x530.jpg" alt="សៀវភៅផ្ទះឈើខ្មែរ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សៀវភៅផ្ទះឈើខ្មែរ</h3>
+                            <div class="product-price">$50.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 9 -->
+                    <div class="product-card" title="ដូងក្រអូបខ្មែរ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ដូងក្រអូបខ្មែរ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ដូងក្រអូបខ្មែរ</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 10 -->
+                    <div class="product-card" title="ឆាបន្លែចម្រុះគ្រប់មុខ">
+                        <div class="product-image"><img src="../images/Fried-Mixed-Vegetables-20220703153959-530x530.jpg" alt="ឆាបន្លែចម្រុះគ្រប់មុខ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ឆាបន្លែចម្រុះគ្រប់មុខ</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 11 -->
+                    <div class="product-card" title="ត្រីទឹកជ្រលក់ប័រជូរអែម">
+                        <div class="product-image"><img src="../images/Fish-with-Lemon-Butter-Sauce-20220607214059-530x530.jpg" alt="ត្រីទឹកជ្រលក់ប័រជូរអែម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ត្រីទឹកជ្រលក់ប័រជូរអែម</h3>
+                            <div class="product-price">$6.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 12 -->
+                    <div class="product-card" title="ដំឡូងបារាំងចៀន">
+                        <div class="product-image"><img src="../images/French-Fried-20220623214442-530x530.jpg" alt="ដំឡូងបារាំងចៀន"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ដំឡូងបារាំងចៀន</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 13 -->
+                    <div class="product-card" title="ទឹកការ៉ុត ឬ ទឹកឪឡឹក">
+                        <div class="product-image"><img src="../images/Carrot-Juice-or-Pomegranate-Juice-20220607214059-530x530.jpg" alt="ទឹកការ៉ុត ឬ ទឹកឪឡឹក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកការ៉ុត ឬ ទឹកឪឡឹក</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 14 -->
+                    <div class="product-card" title="ផ្លែប័រលាយជាមួយស្វាយទុំនិងបង្គា​ស្រស់">
+                        <div class="product-image"><img src="../images/Mango-Avocado-Salad1-20220607214059-530x530.jpg" alt="ផ្លែប័រលាយជាមួយស្វាយទុំនិងបង្គា​ស្រស់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ផ្លែប័រលាយជាមួយស្វាយទុំនិងបង្គា​ស្រស់</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 15 -->
+                    <div class="product-card" title="បាយសាច់ជ្រូកចៀន">
+                        <div class="product-image"><img src="../images/Fried-pork-with-rice-20220703153325-530x530.jpg" alt="បាយសាច់ជ្រូកចៀន"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បាយសាច់ជ្រូកចៀន</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 16 -->
+                    <div class="product-card" title="តែបៃតង Frappe">
+                        <div class="product-image"><img src="../images/Green-Tea-Frapped-20220623214806-530x530.jpg" alt="តែបៃតង Frappe"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">តែបៃតង Frappe</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 17 -->
+                    <div class="product-card" title="ម៉ូចាទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-Lathe-20220623214312-530x530.jpg" alt="ម៉ូចាទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ម៉ូចាទឹកកក</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 18 -->
+                    <div class="product-card" title="តែក្រូចឆ្មាក្តៅ">
+                        <div class="product-image"><img src="../images/Hot-Lemon-Tea-20220623221416-530x530.jpg" alt="តែក្រូចឆ្មាក្តៅ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">តែក្រូចឆ្មាក្តៅ</h3>
+                            <div class="product-price">$2.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 19 -->
+                    <div class="product-card" title="អាមេរិចខេនណូទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-Americano-20220623220754-530x530.jpg" alt="អាមេរិចខេនណូទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">អាមេរិចខេនណូទឹកកក</h3>
+                            <div class="product-price">$2.30</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 20 -->
+                    <div class="product-card" title="ម៉ូចាសទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-White-Mocha-20220623214952-530x530.jpg" alt="ម៉ូចាសទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ម៉ូចាសទឹកកក</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 21 -->
+                    <div class="product-card" title="តែបៃតងឡាតេទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-Green-Tea-Lathe-20220623214014-530x530.jpg" alt="តែបៃតងឡាតេទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">តែបៃតងឡាតេទឹកកក</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 22 -->
+                    <div class="product-card" title="ឡាតេក្តៅ">
+                        <div class="product-image"><img src="../images/Hot-Latte1-20220517212500-530x530.jpg" alt="ឡាតេក្តៅ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ឡាតេក្តៅ</h3>
+                            <div class="product-price">$2.20</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 23 -->
+                    <div class="product-card" title="Museum ឡាតេទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-Museum-Latte-20220607214059-530x530.jpg" alt="Museum ឡាតេទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Museum ឡាតេទឹកកក</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 24 -->
+                    <div class="product-card" title="ទឹកក្រូចឆ្មាជីអង្កាម">
+                        <div class="product-image"><img src="../images/Lychee-Mint-and-Lime-20220623215834-530x530.jpg" alt="ទឹកក្រូចឆ្មាជីអង្កាម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកក្រូចឆ្មាជីអង្កាម</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 25 -->
+                    <div class="product-card" title="កាពូស៊ីណូទឹកកក">
+                        <div class="product-image"><img src="../images/Iced-Cappuccino-20220623214628-530x530.jpg" alt="កាពូស៊ីណូទឹកកក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">កាពូស៊ីណូទឹកកក</h3>
+                            <div class="product-price">$2.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 26 -->
+                    <div class="product-card" title="តែផាសិនទឹកកកជាមួយជីអង្កាម">
+                        <div class="product-image"><img src="../images/Iced-Passion-Soda-20220623215421-530x530.jpg" alt="តែផាសិនទឹកកកជាមយជីអង្កាម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">តែផាសិនទឹកកកជាមួយជីអង្កាម</h3>
+                            <div class="product-price">$2.25</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 27 -->
+                    <div class="product-card" title="ម៉ាក់ឈីអាតូ">
+                        <div class="product-image"><img src="../images/Macchiato-20220623215700-530x530.jpg" alt="ម៉ាក់ឈីអាតូ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ម៉ាក់ឈីអាតូ</h3>
+                            <div class="product-price">$2.75</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 28 -->
+                    <div class="product-card" title="នំដានីសផ្លែប៉ោម">
+                        <div class="product-image"><img src="../images/bb-20220623221533-530x530.jpg" alt="នំដានីសផ្លែប៉ោម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">នំដានីសផ្លែប៉ោម</h3>
+                            <div class="product-price">$2.40</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 29 -->
+                    <div class="product-card" title="ទឹកផាសិនចេកក្រូចស្វាយជាមួយទឹកឃ្មុំ">
+                        <div class="product-image"><img src="../images/Mango-Banana-Passion-Orange-with-honey-20220623215107-530x530.jpg" alt="ទឹកផាសិនចេកក្រូចស្វាយជាមួយទឹកឃ្មុំ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកផាសិនចេកក្រូចស្វាយជាមួយទឹកឃ្មុំ</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 30 -->
+                    <div class="product-card" title="ផ្លែស្ត្របឺរីក្រឡុក">
+                        <div class="product-image"><img src="../images/Mixed-Berries-Yogurt-20220607214059-530x530.jpg" alt="ផ្លែស្ត្របឺរីក្រឡុក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ផ្លែស្ត្របឺរីក្រឡុក</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 31 -->
+                    <div class="product-card" title="ចានផ្លែឈើស្រស់">
+                        <div class="product-image"><img src="../images/mixed-fruit-20220607214059-530x530.jpg" alt="ចានផ្លែឈើស្រស់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ចានផ្លែឈើស្រស់</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 32 -->
+                    <div class="product-card" title="នំក្រូសង់ធម្មតា">
+                        <div class="product-image"><img src="../images/Plain-Croissant-20220623220951-530x530.jpg" alt="នំក្រូសង់ធម្មតា"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">នំក្រូសង់ធម្មតា</h3>
+                            <div class="product-price">$1.75</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 33 -->
+                    <div class="product-card" title="សម្លម្ជូរដើមក្តាត">
+                        <div class="product-image"><img src="../images/rice-with-fish-20220607214059-530x530.jpg" alt="សម្លម្ជូរដើមក្តាត"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សម្លម្ជូរដើមក្តាត</h3>
+                            <div class="product-price">$5.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 34 -->
+                    <div class="product-card" title="នំបុ័ងក្រឡុកផ្លែទំពាំងបាយជូក្រៀម">
+                        <div class="product-image"><img src="../images/Roll-Raisin-20220623221118-530x530.jpg" alt="នំបុ័ងក្រឡុកផ្លែទំពាំងបាយជូក្រៀម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">នំបុ័ងក្រឡុកផ្លែទំពាំងបាយជូក្រៀម</h3>
+                            <div class="product-price">$1.80</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 35 -->
+                    <div class="product-card" title="សាំងវិចសាច់មាន់">
+                        <div class="product-image"><img src="../images/SANDWICH-CHICKEN-20220517213553-530x530.jpg" alt="សាំងវិចសាច់មាន់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សាំងវិចសាច់មាន់</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 36 -->
+                    <div class="product-card" title="នំសណ្តែកស">
+                        <div class="product-image"><img src="../images/aa-20220623221255-530x530.jpg" alt="នំសណ្តែកស"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">នំសណ្តែកស</h3>
+                            <div class="product-price">$2.25</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 37 -->
+                    <div class="product-card" title="សាច់គោអាំងនៅលើចានក្តៅ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="សាច់គោអាំងនៅលើចានក្តៅ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សាច់គោអាំងនៅលើចានក្តៅ</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 38 -->
+                    <div class="product-card" title="សម្លកកូរត្រី">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="សម្លកកូរត្រី"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សម្លកកូរត្រី</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 39 -->
+                    <div class="product-card" title="គុយទាវឆាជាមួយសាច់គោ/សាច់ជ្រូក/មាន់">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="គុយទាវឆាជាមួយសាច់គោ/សាច់ជ្រូក/មាន់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">គុយទាវឆាជាមួយសាច់គោ/សាច់ជ្រូក/មាន់</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 40 -->
+                    <div class="product-card" title="បង្គាបំពងជាមួយទឹកដោះគោដូង">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="បង្គាបំពងជាមួយទឹកដោះគោដូង"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បង្គាបំពងជាមួយទឹកដោះគោដូង</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 41 -->
+                    <div class="product-card" title="ឆាត្រប់សាច់ជ្រូកចិញ្ច្រាំ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ឆាត្រប់សាច់ជ្រូកចិញ្ច្រាំ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ឆាត្រប់សាច់ជ្រូកចិញ្ច្រាំ</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 42 -->
+                    <div class="product-card" title="ទឹកគ្រឿងបាត់ដំបង">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ទឹកគ្រឿងបាត់ដំបង"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ទឹកគ្រឿងបាត់ដំបង</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 43 -->
+                    <div class="product-card" title="ស៊ុបបន្លែតៅហ៊ូ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ស៊ុបបន្លែតៅហ៊ូ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ស៊ុបបន្លែតៅហ៊ូ</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 44 -->
+                    <div class="product-card" title="ប្រហុកលីង (អាំង)">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ប្រហុកលីង (អាំង)"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ប្រហុកលីង (អាំង)</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 45 -->
+                    <div class="product-card" title="សម្លប្រហើរត្រីអាំង">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="សម្លប្រហើរត្រីអាំង"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សម្លប្រហើរត្រីអាំង</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 46 -->
+                    <div class="product-card" title="ប្រហុកចំហុយ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ប្រហុកចំហុយ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ប្រហុកចំហុយ</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 47 -->
+                    <div class="product-card" title="នំផ្លែឈើស្រស់">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="នំផ្លែឈើស្រស់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">នំផ្លែឈើស្រស់</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 48 -->
+                    <div class="product-card" title="ផ្លែឈើស្រស់ចម្រុះ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ផ្លែឈើស្រស់ចម្រុះ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ផ្លែឈើស្រស់ចម្រុះ</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 49 -->
+                    <div class="product-card" title="បង្អែមផ្លែបឺរស្រស់">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="បង្អែមផ្លែបឺរស្រស់"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បង្អែមផ្លែបឺរស្រស់</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 50 -->
+                    <div class="product-card" title="ពងទាចៀនសាច់មាន់ឈីសនិងហែម">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ពងទាចៀនសាច់មាន់ឈីសនិងហែម"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ពងទាចៀនសាច់មាន់ឈីសនិងហែម</h3>
+                            <div class="product-price">$4.75</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 51 -->
+                    <div class="product-card" title="ត្រីបន្ទះដំឡូងបារាំងបំពង">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ត្រីបន្ទះដំឡូងបារាំងបំពង"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ត្រីបន្ទះដំឡូងបារាំងបំពង</h3>
+                            <div class="product-price">$5.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 52 -->
+                    <div class="product-card" title="បាយសាច់មាន់ចៀន">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="បាយសាច់មាន់ចៀន"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បាយសាច់មាន់ចៀន</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 53 -->
+                    <div class="product-card" title="សម្លកកូរត្រី ឬ សម្លសាច់ជ្រូក">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="សម្លកកូរត្រី ឬ សម្លសាច់ជ្រូក"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សម្លកកូរត្រី ឬ សម្លសាច់ជ្រូក</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 54 -->
+                    <div class="product-card" title="ពងមាន់ចៀនបែបមេឌីទែរ៉ាណេ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ពងមាន់ចៀនបែបមេឌីទែរ៉ាណេ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ពងមាន់ចៀនបែបមេឌីទែរ៉ាណេ</h3>
+                            <div class="product-price">$4.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 55 -->
+                    <div class="product-card" title="ស៉្បាហ្គេតទីខ្មៅគ្រឿងសមុទ្រ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="ស៉្បាហ្គេតទីខ្មៅគ្រឿងសមុទ្រ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">ស៉្បាហ្គេតទីខ្មៅគ្រឿងសមុទ្រ</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 56 -->
+                    <div class="product-card" title="សាឡាត់មាន់បំពងស្រួយ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="សាឡាត់មាន់បំពងស្រួយ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">សាឡាត់មាន់បំពងស្រួយ</h3>
+                            <div class="product-price">$4.50</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 57 -->
+                    <div class="product-card" title="បាញ់ឆែវ">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="បាញ់ឆែវ"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">បាញ់ឆែវ</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">បន្ថែមទៅកន្ត្រក</a>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation CTA -->
+        <section class="reservation-cta">
+            <div class="container">
+                <h2>តើអ្នកត្រៀមខ្លួនក្នុងការទទួលទានហើយឬនៅ?</h2>
+                <p>កម្មង់ម្ហូបឥឡូវនេះដើម្បីទទួលបានបទពិសោធន៍ដ៏ពិសេស</p>
+                <a href="contact.html" class="cta-button secondary">កម្មង់ម្ហូបឥឡូវនេះ</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>The Museum Café</h3>
+                        <p>ភោជនីយដ្ឋានដែលផ្តោតលើគុណភាព និងសេវាកម្មដ៏ល្អបំផុត។</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>ម៉ោងដំណើរការ</h4>
+                    <p>រាល់ថ្ងៃ: ៩:០០ ព្រឹក - ១០:០០ យប់<br>
+                    បើករាល់ថ្ងៃ<br>
+                    ៧ ថ្ងៃក្នុងមួយសប្តាហ៍</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ទាក់ទងយើងខ្ញុំ</h4>
+                    <p>ទូរស័ព្ទ: <a href="tel:+85586685665">+855 86 685 665</a><br>
+                    អ៊ីមែល: <a href="mailto:themusecaffe@gmail.com">themusecaffe@gmail.com</a><br>
+                    អាសយដ្ឋាន: Preah Ang Makhak Vann (ផ្លូវ ១៧៨) ភ្នំពេញ កម្ពុជា</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/themuseumcafepp/" class="social-link glass" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/explore/locations/272298416475467/the-museum-cafe/" class="social-link glass" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; ២០២៦ The Museum Café. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .menu-section {
+            padding: 60px 0;
+            background-color: #444444;
+        }
+
+        .menu-category {
+            margin-bottom: 50px;
+        }
+
+        .menu-category h3 {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-gold);
+        }
+
+        .menu-items {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateX(5px);
+        }
+
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            gap: 1rem;
+        }
+
+        .menu-item h4 {
+            color: var(--primary-dark);
+            font-size: 1.2rem;
+        }
+
+        .price {
+            color: var(--primary-gold);
+            font-weight: 700;
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+
+        .menu-description {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            font-style: italic;
+        }
+
+        .wine-section {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #2a2a2a 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        .wine-section h3 {
+            color: var(--primary-gold);
+        }
+
+        .wine-intro {
+            color: var(--secondary-white);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .menu-category h3 {
+                font-size: 1.5rem;
+            }
+
+            .menu-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+        
+        /* Using global golden button design from home section */
+    </style>
+
+    <script src="../js/dropdown-lang.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/chatbot.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>

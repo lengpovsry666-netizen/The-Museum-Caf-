@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium menu and quality wine selection">
+    <title>Menu | The Museum Café</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chatbot.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">The Museum Café</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn">Language ▼</button>
+                    <div class="dropdown-content">
+                        <a href="../pages/menu.html">ខ្មែរ</a>
+                        <a href="#" onclick="switchLanguage('en')" class="active-lang">English</a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="background-image: url('../images/2.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 60px 20px;">
+        <div class="hero-content">
+            <h2>Our Menu</h2>
+            <p>Premium menu crafted by skilled chefs</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Product Cards Section -->
+        <section class="product-cards-section">
+            <div class="container">
+                <div class="product-cards-header">
+                    <h2 class="product-cards-title">Featured Items</h2>
+                    <p class="product-cards-subtitle">Discover our most popular dishes and beverages</p>
+                </div>
+                <div class="products-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card" title="Beef Steak With Kompot Pepper Sauce">
+                        <div class="product-image"><img src="../images/BEEF-STEAK-WITH-KAMPOT-PEPPER-SAUCE-20220522114006-530x530.jpg" alt="Beef Steak With Kompot Pepper Sauce"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Beef Steak With Kompot Pepper Sauce</h3>
+                            <div class="product-price">$10.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 2 -->
+                    <div class="product-card" title="Beef Lok Lak With Jasmine Rice">
+                        <div class="product-image"><img src="../images/Beef-Lok-Lak-with-Jasmine-Rice-20220607214059-530x530.jpg" alt="Beef Lok Lak With Jasmine Rice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Beef Lok Lak With Jasmine Rice</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 3 -->
+                    <div class="product-card" title="Fish Amok">
+                        <div class="product-image"><img src="../images/Fish-Amok-20220607214059-530x530.jpg" alt="Fish Amok"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fish Amok</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 4 -->
+                    <div class="product-card" title="Spaghetti Carbonara">
+                        <div class="product-image"><img src="../images/Spaghetti-Carbonara-20220607214059-530x530.jpg" alt="Spaghetti Carbonara"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Spaghetti Carbonara</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 5 -->
+                    <div class="product-card" title="Cafe Au Lait">
+                        <div class="product-image"><img src="../images/Cafe-Au-Lait-20220623220025-530x530.jpg" alt="Cafe Au Lait"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Cafe Au Lait</h3>
+                            <div class="product-price">$2.75</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 6 -->
+                    <div class="product-card" title="Carrot Juice">
+                        <div class="product-image"><img src="../images/Carrot-Juice-20220623220147-530x530.jpg" alt="Carrot Juice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Carrot Juice</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 7 -->
+                    <div class="product-card" title="Fresh Juice, Apple, Water Melon and Beetroot">
+                        <div class="product-image"><img src="../images/Fresh-Juice-Apple-Water-Melon-and-Pomegranate-20220607214059-530x530.jpg" alt="Fresh Juice, Apple, Water Melon and Beetroot"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fresh Juice, Apple, Water Melon and Beetroot</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 8 -->
+                    <div class="product-card" title="Cambodian Wooden House Book">
+                        <div class="product-image"><img src="../images/Cambodian-Wooden-House-Book-20220517163050-530x530.jpg" alt="Cambodian Wooden House Book"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Cambodian Wooden House Book</h3>
+                            <div class="product-price">$50.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 9 -->
+                    <div class="product-card" title="Khmer Fragrant Coconut">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Khmer Fragrant Coconut"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Khmer Fragrant Coconut</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 10 -->
+                    <div class="product-card" title="Fried Mixed Vegetables">
+                        <div class="product-image"><img src="../images/Fried-Mixed-Vegetables-20220703153959-530x530.jpg" alt="Fried Mixed Vegetables"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Mixed Vegetables</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 11 -->
+                    <div class="product-card" title="Fish Lemon Butter Sauce">
+                        <div class="product-image"><img src="../images/Fish-with-Lemon-Butter-Sauce-20220607214059-530x530.jpg" alt="Fish Lemon Butter Sauce"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fish Lemon Butter Sauce</h3>
+                            <div class="product-price">$6.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 12 -->
+                    <div class="product-card" title="French Fried">
+                        <div class="product-image"><img src="../images/French-Fried-20220623214442-530x530.jpg" alt="French Fried"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">French Fried</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 13 -->
+                    <div class="product-card" title="Carrot Juice or Watermelon Juice">
+                        <div class="product-image"><img src="../images/Carrot-Juice-or-Pomegranate-Juice-20220607214059-530x530.jpg" alt="Carrot Juice or Watermelon Juice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Carrot Juice or Watermelon Juice</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 14 -->
+                    <div class="product-card" title="Avocado Mixed with Ripe Mango And Fresh Shrimp">
+                        <div class="product-image"><img src="../images/Mango-Avocado-Salad1-20220607214059-530x530.jpg" alt="Avocado Mixed with Ripe Mango And Fresh Shrimp"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Avocado Mixed with Ripe Mango And Fresh Shrimp</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 15 -->
+                    <div class="product-card" title="Fried Pork With Rice">
+                        <div class="product-image"><img src="../images/Fried-pork-with-rice-20220703153325-530x530.jpg" alt="Fried Pork With Rice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Pork With Rice</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 16 -->
+                    <div class="product-card" title="Green Tea Frappe">
+                        <div class="product-image"><img src="../images/Green-Tea-Frapped-20220623214806-530x530.jpg" alt="Green Tea Frappe"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Green Tea Frappe</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 17 -->
+                    <div class="product-card" title="Iced Mocha">
+                        <div class="product-image"><img src="../images/Iced-Lathe-20220623214312-530x530.jpg" alt="Iced Mocha"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Mocha</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 18 -->
+                    <div class="product-card" title="Hot Lemon Tea">
+                        <div class="product-image"><img src="../images/Hot-Lemon-Tea-20220623221416-530x530.jpg" alt="Hot Lemon Tea"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Hot Lemon Tea</h3>
+                            <div class="product-price">$2.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 19 -->
+                    <div class="product-card" title="Iced Americano">
+                        <div class="product-image"><img src="../images/Iced-Americano-20220623220754-530x530.jpg" alt="Iced Americano"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Americano</h3>
+                            <div class="product-price">$2.30</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 20 -->
+                    <div class="product-card" title="Iced White Mocha">
+                        <div class="product-image"><img src="../images/Iced-White-Mocha-20220623214952-530x530.jpg" alt="Iced White Mocha"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced White Mocha</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 21 -->
+                    <div class="product-card" title="Iced Green Tea Latte">
+                        <div class="product-image"><img src="../images/Iced-Green-Tea-Lathe-20220623214014-530x530.jpg" alt="Iced Green Tea Latte"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Green Tea Latte</h3>
+                            <div class="product-price">$2.90</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 22 -->
+                    <div class="product-card" title="Hot Latte">
+                        <div class="product-image"><img src="../images/Hot-Latte1-20220517212500-530x530.jpg" alt="Hot Latte"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Hot Latte</h3>
+                            <div class="product-price">$2.20</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 23 -->
+                    <div class="product-card" title="Iced Museum Latte">
+                        <div class="product-image"><img src="../images/Iced-Museum-Latte-20220607214059-530x530.jpg" alt="Iced Museum Latte"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Museum Latte</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 24 -->
+                    <div class="product-card" title="Lychee Mint and Lime">
+                        <div class="product-image"><img src="../images/Lychee-Mint-and-Lime-20220623215834-530x530.jpg" alt="Lychee Mint and Lime"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Lychee Mint and Lime</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 25 -->
+                    <div class="product-card" title="Iced Cappuccino">
+                        <div class="product-image"><img src="../images/Iced-Cappuccino-20220623214628-530x530.jpg" alt="Iced Cappuccino"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Cappuccino</h3>
+                            <div class="product-price">$2.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 26 -->
+                    <div class="product-card" title="Iced Passion Fruit Tea and Mint">
+                        <div class="product-image"><img src="../images/Iced-Passion-Soda-20220623215421-530x530.jpg" alt="Iced Passion Fruit Tea and Mint"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Passion Fruit Tea and Mint</h3>
+                            <div class="product-price">$2.25</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 27 -->
+                    <div class="product-card" title="Macchiato">
+                        <div class="product-image"><img src="../images/Macchiato-20220623215700-530x530.jpg" alt="Macchiato"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Macchiato</h3>
+                            <div class="product-price">$2.75</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 28 -->
+                    <div class="product-card" title="Apple Danish">
+                        <div class="product-image"><img src="../images/bb-20220623221533-530x530.jpg" alt="Apple Danish"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Apple Danish</h3>
+                            <div class="product-price">$2.40</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 29 -->
+                    <div class="product-card" title="Mango Banana Passion Orange with honey">
+                        <div class="product-image"><img src="../images/Mango-Banana-Passion-Orange-with-honey-20220623215107-530x530.jpg" alt="Mango Banana Passion Orange with honey"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mango Banana Passion Orange with honey</h3>
+                            <div class="product-price">$3.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 30 -->
+                    <div class="product-card" title="Mixed Strawberry Juice">
+                        <div class="product-image"><img src="../images/Mixed-Berries-Yogurt-20220607214059-530x530.jpg" alt="Mixed Strawberry Juice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mixed Strawberry Juice</h3>
+                            <div class="product-price">$3.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 31 -->
+                    <div class="product-card" title="Fresh Fruits Platter">
+                        <div class="product-image"><img src="../images/mixed-fruit-20220607214059-530x530.jpg" alt="Fresh Fruits Platter"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fresh Fruits Platter</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 32 -->
+                    <div class="product-card" title="Plain Croissant">
+                        <div class="product-image"><img src="../images/Plain-Croissant-20220623220951-530x530.jpg" alt="Plain Croissant"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Plain Croissant</h3>
+                            <div class="product-price">$1.75</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 33 -->
+                    <div class="product-card" title="Grean Papaya or Kdat Sour Soup">
+                        <div class="product-image"><img src="../images/rice-with-fish-20220607214059-530x530.jpg" alt="Grean Papaya or Kdat Sour Soup"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Grean Papaya or Kdat Sour Soup</h3>
+                            <div class="product-price">$5.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 34 -->
+                    <div class="product-card" title="Roll Raisin">
+                        <div class="product-image"><img src="../images/Roll-Raisin-20220623221118-530x530.jpg" alt="Roll Raisin"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Roll Raisin</h3>
+                            <div class="product-price">$1.80</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 35 -->
+                    <div class="product-card" title="Chicken Sandwich">
+                        <div class="product-image"><img src="../images/SANDWICH-CHICKEN-20220517213553-530x530.jpg" alt="Chicken Sandwich"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Chicken Sandwich</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 36 -->
+                    <div class="product-card" title="White beans">
+                        <div class="product-image"><img src="../images/aa-20220623221255-530x530.jpg" alt="White beans"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">White beans</h3>
+                            <div class="product-price">$2.25</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 37 -->
+                    <div class="product-card" title="Grilled Beef On Hotter Plate">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Grilled Beef On Hotter Plate"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Grilled Beef On Hotter Plate</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 38 -->
+                    <div class="product-card" title="Samlor Kor Ko Trei">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Samlor Kor Ko Trei"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Samlor Kor Ko Trei</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 39 -->
+                    <div class="product-card" title="Fried Noodle with Beef/Pork/Chicken">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fried Noodle with Beef/Pork/Chicken"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Noodle with Beef/Pork/Chicken</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 40 -->
+                    <div class="product-card" title="Fried Shrimp with Coconut Milk">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fried Shrimp with Coconut Milk"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Shrimp with Coconut Milk</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 41 -->
+                    <div class="product-card" title="Fried Eggplants With Mince Meat">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fried Eggplants With Mince Meat"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Eggplants With Mince Meat</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 42 -->
+                    <div class="product-card" title="Toeuk Kroeung Battambong">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Toeuk Kroeung Battambong"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Toeuk Kroeung Battambong</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 43 -->
+                    <div class="product-card" title="Tofu Vegetables Soup">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Tofu Vegetables Soup"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Tofu Vegetables Soup</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 44 -->
+                    <div class="product-card" title="Prohok Ling ( Roasted )">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Prohok Ling ( Roasted )"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Prohok Ling ( Roasted )</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 45 -->
+                    <div class="product-card" title="Pro Heur Grilled Fish">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Pro Heur Grilled Fish"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Pro Heur Grilled Fish</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 46 -->
+                    <div class="product-card" title="Steam Prohok">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Steam Prohok"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Steam Prohok</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 47 -->
+                    <div class="product-card" title="Fresh Fruits Pancake">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fresh Fruits Pancake"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fresh Fruits Pancake</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 48 -->
+                    <div class="product-card" title="Mixed Tropical Fresh Fruits">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Mixed Tropical Fresh Fruits"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mixed Tropical Fresh Fruits</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 49 -->
+                    <div class="product-card" title="Fresh Avocado Dessert">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fresh Avocado Dessert"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fresh Avocado Dessert</h3>
+                            <div class="product-price">$4.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 50 -->
+                    <div class="product-card" title="Omelette & Ham / Cheese / Chicken">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Omelette & Ham / Cheese / Chicken"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Omelette & Ham / Cheese / Chicken</h3>
+                            <div class="product-price">$4.75</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 51 -->
+                    <div class="product-card" title="Fish and Chips">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fish and Chips"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fish and Chips</h3>
+                            <div class="product-price">$5.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 52 -->
+                    <div class="product-card" title="Fried Chicken With Rice">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Fried Chicken With Rice"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fried Chicken With Rice</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 53 -->
+                    <div class="product-card" title="Korko Fish or Pork Soup">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Korko Fish or Pork Soup"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Korko Fish or Pork Soup</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 54 -->
+                    <div class="product-card" title="Mediterranean Omelette">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Mediterranean Omelette"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Mediterranean Omelette</h3>
+                            <div class="product-price">$4.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 55 -->
+                    <div class="product-card" title="Black Spaghetti with Seafood">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Black Spaghetti with Seafood"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Black Spaghetti with Seafood</h3>
+                            <div class="product-price">$6.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 56 -->
+                    <div class="product-card" title="Crispy Chicken Salad">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Crispy Chicken Salad"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Crispy Chicken Salad</h3>
+                            <div class="product-price">$4.50</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Card 57 -->
+                    <div class="product-card" title="Crepes">
+                        <div class="product-image"><img src="../images/coconut-20220623215300-530x530.jpg" alt="Crepes"></div>
+                        <div class="product-info">
+                            <h3 class="product-name">Crepes</h3>
+                            <div class="product-price">$5.00</div>
+                            <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation CTA -->
+        <section class="reservation-cta">
+            <div class="container">
+                <h2>Ready to Dine?</h2>
+                <p>Reserve your table for an exceptional experience</p>
+                <a href="contact.html" class="cta-button secondary">Make Reservation</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>The Museum Café</h3>
+                        <p>A fine dining restaurant focused on quality and exceptional service.</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Daily: 9:00 AM - 10:00 PM<br>
+                    All Days Open<br>
+                    7 Days a Week</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Phone: <a href="tel:+85586685665">+855 86 685 665</a><br>
+                    Email: <a href="mailto:themusecaffe@gmail.com">themusecaffe@gmail.com</a><br>
+                    Address: Preah Ang Makhak Vann (Street 178), Phnom Penh, Cambodia</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/themuseumcafepp/" class="social-link glass" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/explore/locations/272298416475467/the-museum-cafe/" class="social-link glass" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Museum Café. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .menu-section {
+            padding: 80px 0;
+            background-color: #444444;
+        }
+
+        .menu-category {
+            margin-bottom: 3rem;
+        }
+
+        .menu-category h3 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .menu-category h3::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--primary-gold);
+            margin: 10px auto;
+        }
+
+        .menu-items {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .menu-item {
+            background: var(--secondary-white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-gold);
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateX(10px);
+        }
+
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-header h4 {
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+            margin: 0;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+        }
+
+        .menu-description {
+            color: var(--text-light);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .menu-category h3 {
+                font-size: 1.7rem;
+            }
+            
+            .menu-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .menu-header h4 {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Using global golden button design from home section */
+    </style>
+
+    <script src="../js/dropdown-lang.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/chatbot.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>
